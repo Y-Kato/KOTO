@@ -5,7 +5,7 @@
 **A language that can grow beyond its author's lifetime by leaving meaning open to the future.**\
 **It preserves what was connected to what, and how. The reader creates what happens next.**
 
-English edition · v0.3 draft · December 26, 2026
+[KOTO v1.0 — Core Specification](docs/02-notation.md) · December 27, 2026 · [v0.3 archive](https://github.com/Y-Kato/KWorld_KOTO/tree/308734fce98c8cd94028c60f86caf1cd4f1a9d59)
 
 ## Overview
 
@@ -58,7 +58,7 @@ Even these three lines let the writer choose how much to determine. How much rea
 |---|---|
 | [01. Position and uses](docs/01-position.md) | Individuality and intention, paraphrase, future readers, uses and limits |
 | [What makes KOTO distinctive?](docs/research.md) | Three lines, five paths into linguistics, category theory, knowledge representation and constructed languages |
-| [02. Notation specification](docs/02-notation.md) | Syllabary table, voiced marks, script variation, composition, unknowns and omission |
+| [02. Core Specification](docs/02-notation.md) | Syllabary table, voiced marks, script variation, composition, unknowns and omission |
 | [03. Writing and reading](docs/03-practice.md) | Extract relations from a scene and develop alternate readings |
 | [Nine examples](examples/nine.md) | Poetry, thought, concepts, science, society, music, art, literature, and culture |
 | [Pilot study record](pilot/REPORT.md) | Agreement, misreadings, and invention across four responses to an older version |
@@ -87,7 +87,7 @@ What did you see in the same line? Tell us who read it with you, where your read
 
 There are examples of AI reading some relations from two translated examples and replying in KOTO. How well unused symbols can be inferred, and whether the range of interpretation can be adjusted as intended, remain untested. There is no implementation or official translator.
 
-This draft grew from conversations between a person and ChatGPT. When sharing different readings, please include the version read, the original text, which symbols supported each interpretation, and what you supplied yourself. Above all, we hope to encounter stories we could not have imagined while keeping the same relations.
+KOTO grew from conversations between a person and ChatGPT. When sharing different readings, please include the version read, the original text, which symbols supported each interpretation, and what you supplied yourself. Above all, we hope to encounter stories we could not have imagined while keeping the same relations.
 
 [Share a reading](https://github.com/Y-Kato/KWorld_KOTO/discussions)　·　[Contribution guide](CONTRIBUTING.md)
 

@@ -1,0 +1,293 @@
+{
+  "version": "1.0",
+  "columns": [
+    {
+      "symbol": "あ",
+      "ja": "状態",
+      "en": "state"
+    },
+    {
+      "symbol": "い",
+      "ja": "増大",
+      "en": "increase"
+    },
+    {
+      "symbol": "う",
+      "ja": "減少",
+      "en": "decrease"
+    },
+    {
+      "symbol": "え",
+      "ja": "成立",
+      "en": "onset"
+    },
+    {
+      "symbol": "お",
+      "ja": "解消",
+      "en": "cessation"
+    }
+  ],
+  "rows": [
+    {
+      "symbols": [
+        "あ",
+        "い",
+        "う",
+        "え",
+        "お"
+      ],
+      "ja": [
+        "存在",
+        "存在",
+        "増加",
+        "減少",
+        "発生",
+        "消失"
+      ],
+      "en": [
+        "existence",
+        "existence",
+        "increase",
+        "decrease",
+        "emergence",
+        "disappearance"
+      ]
+    },
+    {
+      "symbols": [
+        "か",
+        "き",
+        "く",
+        "け",
+        "こ"
+      ],
+      "ja": [
+        "隔たり",
+        "隔たり",
+        "離反",
+        "接近",
+        "分離",
+        "隔たりの消失"
+      ],
+      "en": [
+        "separation",
+        "separation",
+        "move apart",
+        "draw near",
+        "divide",
+        "separation disappears"
+      ]
+    },
+    {
+      "symbols": [
+        "さ",
+        "し",
+        "す",
+        "せ",
+        "そ"
+      ],
+      "ja": [
+        "共通性",
+        "類似",
+        "同化",
+        "分化",
+        "共通性発生",
+        "共通性消失"
+      ],
+      "en": [
+        "commonality",
+        "resemble",
+        "grow more alike",
+        "grow different",
+        "commonality arises",
+        "commonality is lost"
+      ]
+    },
+    {
+      "symbols": [
+        "た",
+        "ち",
+        "つ",
+        "て",
+        "と"
+      ],
+      "ja": [
+        "時間差",
+        "先行",
+        "延長",
+        "短縮",
+        "時間差発生",
+        "同時"
+      ],
+      "en": [
+        "time difference",
+        "precede",
+        "interval lengthens",
+        "interval shortens",
+        "time difference arises",
+        "simultaneous / no time difference"
+      ]
+    },
+    {
+      "symbols": [
+        "な",
+        "に",
+        "ぬ",
+        "ね",
+        "の"
+      ],
+      "ja": [
+        "所属",
+        "所属",
+        "深化",
+        "希薄化",
+        "加入",
+        "離脱"
+      ],
+      "en": [
+        "belonging",
+        "belong",
+        "deepen",
+        "weaken",
+        "join",
+        "leave"
+      ]
+    },
+    {
+      "symbols": [
+        "は",
+        "ひ",
+        "ふ",
+        "へ",
+        "ほ"
+      ],
+      "ja": [
+        "作用",
+        "作用",
+        "強化",
+        "減衰",
+        "始動",
+        "停止"
+      ],
+      "en": [
+        "action",
+        "act on",
+        "strengthen",
+        "weaken",
+        "begin",
+        "stop"
+      ]
+    },
+    {
+      "symbols": [
+        "ま",
+        "み",
+        "む",
+        "め",
+        "も"
+      ],
+      "ja": [
+        "連動",
+        "対応",
+        "強化",
+        "弱化",
+        "成立",
+        "解消"
+      ],
+      "en": [
+        "coupling",
+        "correspond",
+        "strengthen",
+        "weaken",
+        "coupling begins",
+        "coupling ends"
+      ]
+    },
+    {
+      "symbols": [
+        "や",
+        "やぃ",
+        "ゆ",
+        "やぇ",
+        "よ"
+      ],
+      "ja": [
+        "認識",
+        "認識",
+        "深化",
+        "希薄化",
+        "発現",
+        "認識消失"
+      ],
+      "en": [
+        "recognition",
+        "perceive",
+        "deepen",
+        "weaken",
+        "notice",
+        "disappear from recognition"
+      ]
+    },
+    {
+      "symbols": [
+        "ら",
+        "り",
+        "る",
+        "れ",
+        "ろ"
+      ],
+      "ja": [
+        "選好",
+        "選好",
+        "増大",
+        "減少",
+        "発生",
+        "消失"
+      ],
+      "en": [
+        "preference",
+        "prefer",
+        "strengthen",
+        "weaken",
+        "preference arises",
+        "preference disappears"
+      ]
+    }
+  ],
+  "operators": {
+    "゙": "reverse",
+    "゚": "reciprocal",
+    "っ": "abrupt",
+    "ー": "extend",
+    "わ": "open",
+    "を": "close",
+    "ゐ": "bind",
+    "ゑ": "recall",
+    "ん": "unknown",
+    "ノﾞ": "question_relation",
+    "ノ゙": "question_relation",
+    "ゝ": "repeat",
+    "ゞ": "repeat_reversed",
+    "ヽ": "vary",
+    "ヾ": "vary_reversed",
+    "々": "repeat_concept",
+    "・": "overlay",
+    "、": "juxtapose",
+    "。": "local_close",
+    "…": "unfinished",
+    "……": "extended_unfinished",
+    "「": "quote_open",
+    "」": "quote_close"
+  },
+  "small_kana": "weak_background_or_incipient",
+  "reference_examples": [
+    "よらー。",
+    "時間ちー",
+    "光ぁー",
+    "ゐ人間や鏡、鏡ヤゑ。",
+    "神は人間",
+    "神ん人間",
+    "神ノﾞ人間",
+    "神、人間"
+  ]
+}
