@@ -1,4 +1,6 @@
-# KOTO | A Language of Relations
+**English**　·　[日本語](jp/README.md)　｜　[Try a first reading](trial/A.md)　·　[Nine examples](examples/nine.md)　·　[Notation](docs/02-notation.md)
+
+![KOTO | A Language of Relations — What remains invariant when meaning changes?](assets/koto.png)
 
 **A language that can grow beyond its author's lifetime by leaving meaning open to the future.**\
 **It preserves what was connected to what, and how. The reader creates what happens next.**
@@ -25,6 +27,14 @@ homeland き く。
 > Grandfather's village receded beneath the dam. Whenever I turn on the tap, its water reaches my hands.
 
 It would be fascinating if two readers made such different stories from the same relations. Both stories contain something moving farther away and something drawing nearer. **What remains between the two readings** is what KOTO cares about.
+
+## What survives interpretation?
+
+A town recedes through a train window. A village sinks beneath a reservoir. What in the second story corresponds to the mother in the first? The grandfather, or the water on the narrator’s hands?
+
+Follow the family ties and you might choose the grandfather. Follow what draws nearer as home recedes and you might choose the water. The correspondence depends on which relation you choose to preserve.
+
+This suggests a question inspired by category theory. If we trace a correspondence from one reading to a second and then to a third, do we preserve the same relations as when we go directly from the first to the third?
 
 ## What kind of language is it?
 
@@ -65,3 +75,5 @@ In Japanese, a change in form can itself carry meaning, as in `持たせます` 
 There are examples of AI reading some relations from two translated examples and replying in KOTO. How well unused symbols can be inferred, and whether the range of interpretation can be adjusted as intended, remain untested. There is no implementation or official translator.
 
 This draft grew from conversations between a person and ChatGPT. When sharing different readings, please include the version read, the original text, which symbols supported each interpretation, and what you supplied yourself. Above all, we hope to encounter stories we could not have imagined while keeping the same relations.
+
+[Share a reading](https://github.com/Y-Kato/KWorld_KOTO/discussions)　·　[Contribution guide](CONTRIBUTING.md)
