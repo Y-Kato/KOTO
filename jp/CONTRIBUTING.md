@@ -10,6 +10,15 @@
 
 [初見の実験](trial/README.md)では、解説を読む前に最初の返答を保存します。[記録用紙](trial/record.md)を使い、共有する前に個人情報などを取り除いてください。
 
+## 共有先の選び方
+
+- 同じ構造から異なる物語が生まれたときや、読みの違いを考察したいときは [Discussions](https://github.com/Y-Kato/KWorld_KOTO/discussions) へ。一連の探究は[探究録](journal/README.md)に残せます。
+- 同じ記号列から[記法](docs/02-notation.md)上、複数の構造が成立する場合は、最小限の作例と各構造を [Issue](https://github.com/Y-Kato/KWorld_KOTO/issues/new) に書いてください。意図された開放性の可能性もあります。新しい記号の案は不要です。
+- 既存の合成で表せない区別は[基本関係提案Issue](https://github.com/Y-Kato/KWorld_KOTO/issues/new?template=basic_relation.md)へ。
+- 仕様とツールの動作が違うときは[不具合報告](https://github.com/Y-Kato/KWorld_KOTO/issues/new?template=tool_bug.md)に版、入力、実際の出力、該当する規則を添えてください。具体的な修正案は [Pull Request](https://github.com/Y-Kato/KWorld_KOTO/compare) へ。
+
+**KOTOの仕様がツールを定義します。** ツールは記述されたものを示します。開放形は、それだけで完成した作品にもなります。v1.0の範囲外に、新しい記述方法が見つかるかもしれません。独自の翻訳実験も歓迎します。読みの正解をツールが決めることはありません。
+
 ## 変更を提案する
 
 <a id="basic-relations"></a>

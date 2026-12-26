@@ -10,6 +10,15 @@ Pick a line from the [examples](examples/nine.md) and share your reading in [Dis
 
 For a [first-reading trial](trial/README.md), save the first response before reading the commentary. Use the [record sheet](trial/record.md) and remove private details before sharing.
 
+## Where to share
+
+- Different stories or readings of the same structure belong in [Discussions](https://github.com/Y-Kato/KWorld_KOTO/discussions). Keep a full exploration in the [Journal](journal/README.md).
+- If the [notation](docs/02-notation.md) supports different parses of one sequence, open an [issue](https://github.com/Y-Kato/KWorld_KOTO/issues/new) with a minimal example and both structures. The ambiguity may be intentional. No new symbol is required.
+- For a distinction that existing compositions cannot express, use the [basic relation proposal](https://github.com/Y-Kato/KWorld_KOTO/issues/new?template=basic_relation.md).
+- If a tool disagrees with the specification, [report a bug](https://github.com/Y-Kato/KWorld_KOTO/issues/new?template=tool_bug.md). Include the version, input, actual output and relevant rule. Submit a concrete fix as a [pull request](https://github.com/Y-Kato/KWorld_KOTO/compare).
+
+**The specification defines the tool.** A tool reports what is written. An open form can be a complete work. A form outside v1.0 may suggest a new way to write. Independent translation experiments are welcome. No tool determines the correct reading.
+
 ## Suggest a change
 
 <a id="basic-relations"></a>
