@@ -8,6 +8,8 @@ These are optional starting points for KOTO v0.3. Use them when exploration fits
 
 **Running a first-reading trial?** Keep this page out of the reader’s context. The [organizer’s procedure](trial/README.md) uses a fresh reader and one file. If you have already seen this guide, you can still explore freely.
 
+[Five paths into research](docs/research.md) offers questions to try and a sample record separating notation, inference and invention.
+
 ## One question you can try here
 
 ```text

@@ -57,6 +57,7 @@ Even these three lines let the writer choose how much to determine. How much rea
 | Start here | Contents |
 |---|---|
 | [01. Position and uses](docs/01-position.md) | Individuality and intention, paraphrase, future readers, uses and limits |
+| [What makes KOTO distinctive?](docs/research.md) | Three lines, five paths into linguistics, category theory, knowledge representation and constructed languages |
 | [02. Notation specification](docs/02-notation.md) | Syllabary table, voiced marks, script variation, composition, unknowns and omission |
 | [03. Writing and reading](docs/03-practice.md) | Extract relations from a scene and develop alternate readings |
 | [Nine examples](examples/nine.md) | Poetry, thought, concepts, science, society, music, art, literature, and culture |
