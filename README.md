@@ -70,6 +70,10 @@ Even these three lines let the writer choose how much to determine. How much rea
 
 In Japanese, a change in form can itself carry meaning, as in `持たせます` versus `持たせマス`. The surrounding words determine what tone emerges. KOTO tries to use both of these properties in one language.
 
+## Explorations — Beyond KOTO
+
+Could a story about a loom help you find a software system? What survives a hundred retellings? [Nine explorations](explorations/README.md) and [ten open questions](explorations/open-questions.md) offer places to start. Take a question with you, even if the tool you build leaves KOTO behind.
+
 ## Current status
 
 There are examples of AI reading some relations from two translated examples and replying in KOTO. How well unused symbols can be inferred, and whether the range of interpretation can be adjusted as intended, remain untested. There is no implementation or official translator.
