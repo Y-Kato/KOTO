@@ -1,0 +1,29 @@
+# Changelog
+
+[Home](README.md) | [Notation specification](docs/02-notation.md)
+
+## v0.3 draft · December 26, 2026
+
+Organized for publication. The specification is separated from readings in the works; it is not applied retroactively to older drafts.
+
+| Topic | Treatment in this version |
+|---|---|
+| Consecutive relation symbols | In explicit form, they combine relations on the same pair of terms. Causality and temporal order are not inferred automatically. |
+| `つ・ぬ・よ・ろ` | Their distinct meanings—shorter interval, weaker belonging, loss of recognition, and loss of preference—are shown with separate contrasts. |
+| `は・ひ・ふ` | Separates strength of an action from increase or decrease of its target. Older readings as promotion or suppression depend on context. |
+| Reference | Explicit `ゐ…ゑ` references stay within a paragraph. Older drafts retain some cross-paragraph references. |
+| Word boundaries | `「」` is introduced to quote concepts that contain kana. |
+| Repetition | `ゞ` reverses direction. Older order substitutions such as increase/decrease are now written explicitly. |
+| Script variation | Read relative to the surrounding text. Examples now include passages where katakana is more common. |
+| Unknowns | Separates an unknown term, an unknown relation, uncertainty about whether to posit a relation, and mere juxtaposition. |
+| Experiments | Separates the [historical work](pilot/KOTO.md) from the [new contrast task](trial/README.md). |
+
+Open questions include collisions between y-row spellings and small kana, multiple references, standalone voiced and semi-voiced marks, explicit negation, and how readers receive script variation. Before adding symbols, investigate whether clearer translations can resolve the ambiguity.
+
+## v0.2 · Pilot-study version
+
+Combined syllabary rows and vowel columns, script difference, potentiality, repetition, objectification, and reference. Created two translations, KOTO instructions, and a third piece without a natural-language original.
+
+## v0.1 · Initial proposal
+
+Tested the idea of borrowing concept words from different languages and expressing relations in kana across nine fields. At the time, `よ` meant expectation. Since v0.2, it has represented loss of recognition.
