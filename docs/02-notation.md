@@ -22,6 +22,8 @@ In `よらー。`, recognition disappears and the duration mark extends preferen
 
 Keep definitions stable within a version. Record new readings in works or journals first. Consider a change in a later version only when composition leaves a distinction unexpressed. Include contrasting examples and the effect on earlier works. Divergence alone is no reason to revise.
 
+**Do not add a basic symbol for a relation expressible by combining existing symbols.** A shorter spelling and the ability to express a new distinction are separate questions. [How to propose a basic relation](../CONTRIBUTING.md#basic-relations)
+
 This version calls writing that lets multiple readers recover the same structure **explicit form**, and writing that deliberately leaves part open **open form**. They may be mixed within a work. "Definition" below means a convention for this version; "reading example" is one possible interpretation.
 
 Treat KOTO like a scripting language. For a given version, symbol definitions, order, and punctuation are fixed; interpretations may vary only within those rules. When reproducing KOTO in a translation, preserve its notation and punctuation exactly, including `。`, `、`, and `・`. Translate the surrounding explanation, not the symbols.

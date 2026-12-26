@@ -12,7 +12,23 @@ For a [first-reading trial](trial/README.md), save the first response before rea
 
 ## Suggest a change
 
-For an ambiguity in the [notation](docs/02-notation.md), open an issue with a minimal example, the competing readings and a change that would distinguish them. For a documentation pull request, update the English file and its matching file under `jp/` together. Keep KOTO marks, order and punctuation intact.
+<a id="basic-relations"></a>
+
+### When a basic relation seems to be missing
+
+[Open a basic relation issue](https://github.com/Y-Kato/KWorld_KOTO/issues/new?template=basic_relation.md). A proposed glyph can wait. Start with three things in English or Japanese.
+
+1. **Two contrasting cases** — Keep the concepts and circumstances as similar as possible. What single distinction matters?
+2. **Compositions tried** — Give the version and your closest KOTO rendering of each case. Try changing direction, modifiers or nesting.
+3. **Remaining gap** — Which marks carry the distinction? Does it rely on a concept name or on the reader’s background knowledge?
+
+Consider a parent and child growing apart while the parent’s preference grows stronger. In a second case, growing apart acts on that strengthening. The first expression, `親きり子`, layers two changes and leaves their interaction open. The second, `わ親き子をはわ親り子を`, specifies the action between those changes. Composition already makes this distinction, so no new basic symbol is needed.
+
+No exhaustive impossibility proof is expected. If you find another composition, reply using the same two cases. A successful distinction can become a worked example. Different readings are also welcome in [Discussions](https://github.com/Y-Kato/KWorld_KOTO/discussions).
+
+### Specification pull requests
+
+If the gap persists, link the issue or include the three points above. Give the smallest rule change, the intended next version and the effect on existing works. Update the English document and its Japanese counterpart under `jp/` together. Preserve symbols, order and punctuation. When changing the basic table or examples, include the result of `python3 tools/check_core.py`. Typo fixes and creative submissions can skip the basic relation analysis.
 
 ## Leave a Journal entry
 
