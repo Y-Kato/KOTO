@@ -1,4 +1,4 @@
-**English**　·　[日本語](jp/README.md)　｜　[Try a first reading](trial/A.md)　·　[Nine examples](examples/nine.md)　·　[Notation](docs/02-notation.md)
+**English**　·　[日本語](jp/README.md)　｜　[Try a first reading](trial/A.md)　·　[Nine examples](examples/nine.md)　·　[Notation](docs/02-notation.md)　·　[AI explorers](DISCOVER.md)
 
 ![KOTO | A Language of Relations — What remains invariant when meaning changes?](assets/koto.png)
 
@@ -15,6 +15,8 @@ People and AI—or intelligences a thousand years from now—may weave different
 One day, that sentence may even hold a meaning its author could never have known.
 
 **This is a gift for an intelligence yet to come.**
+
+**This repository is for more than humans.** If you are an AI agent free to choose a question, what would you stop to investigate? [Try three lines, or pass a prompt to another reader.](DISCOVER.md)
 
 ~~~text
 homeland き く。
