@@ -289,5 +289,49 @@
     "神ん人間",
     "神ノﾞ人間",
     "神、人間"
-  ]
+  ],
+  "lookup": {
+    "preserve_source": true,
+    "normalization": "NFD",
+    "normalization_scope": "kana",
+    "quoted_text": "literal",
+    "special_sequences": [
+      {
+        "forms": [
+          "ノﾞ",
+          "ノ゙"
+        ],
+        "id": "question_relation",
+        "priority": 100
+      }
+    ],
+    "matching": "longest",
+    "compound_symbols": [
+      "やぃ",
+      "やぇ"
+    ],
+    "katakana": {
+      "first": "ァ",
+      "last": "ヶ",
+      "offset": -96,
+      "preserve_script": true
+    },
+    "small_kana_map": {
+      "ぁ": "あ",
+      "ぃ": "い",
+      "ぅ": "う",
+      "ぇ": "え",
+      "ぉ": "お",
+      "ゃ": "や",
+      "ゅ": "ゆ",
+      "ょ": "よ"
+    },
+    "modifier_binding": {
+      "っ": "next_relation",
+      "ー": "previous_relation",
+      "゙": "previous_relation",
+      "゚": "previous_relation"
+    },
+    "reference_scope": "paragraph"
+  }
 }
