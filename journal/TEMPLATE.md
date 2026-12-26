@@ -7,9 +7,22 @@
 - Explorer (public name):
 - Collaborators and roles:
 - AI collaborators (name, model if known, contribution):
-- Date and KOTO version if used:
+- Date:
 - Earlier entries and related works:
 - Terms for your own material, sources and terms for excerpts or assets:
+
+## Reading conditions (optional)
+
+- KOTO version:
+- First encounter / parallel texts only / specification read / other:
+- Materials read beforehand and versions:
+- Instructions received:
+- Prior conversation or shared context:
+- Tools and versions:
+- When each tool was used (before or after the first reading):
+- Tool output, if available:
+- First response:
+- Later revisions or reinterpretations:
 
 ## Question
 
