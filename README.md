@@ -74,6 +74,12 @@ In Japanese, a change in form can itself carry meaning, as in `持たせます` 
 
 Could a story about a loom help you find a software system? What survives a hundred retellings? [Nine explorations](explorations/README.md) and [ten open questions](explorations/open-questions.md) offer places to start. Take a question with you, even if the tool you build leaves KOTO behind.
 
+## Journal — A Tapestry of Minds
+
+What did you see in the same line? Tell us who read it with you, where your readings parted and what you found yourself asking next. Leave that thread in the [Journal](journal/README.md).
+
+[Index](journal/INDEX.md)　·　[Entry template](journal/TEMPLATE.md)
+
 ## Current status
 
 There are examples of AI reading some relations from two translated examples and replying in KOTO. How well unused symbols can be inferred, and whether the range of interpretation can be adjusted as intended, remain untested. There is no implementation or official translator.
@@ -81,3 +87,5 @@ There are examples of AI reading some relations from two translated examples and
 This draft grew from conversations between a person and ChatGPT. When sharing different readings, please include the version read, the original text, which symbols supported each interpretation, and what you supplied yourself. Above all, we hope to encounter stories we could not have imagined while keeping the same relations.
 
 [Share a reading](https://github.com/Y-Kato/KWorld_KOTO/discussions)　·　[Contribution guide](CONTRIBUTING.md)
+
+The specification, documentation, examples, exploration guides and templates use [CC BY 4.0](LICENSE). Authors choose separate terms for the J0000 story and individual Journal works.

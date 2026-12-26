@@ -34,3 +34,5 @@
 あなたの分野なら何を試すだろう。もし誰かに見せたくなったら、スケッチも、失敗談も、独立したプロジェクトへのリンクも、[Discussions](https://github.com/Y-Kato/KWorld_KOTO/discussions)で歓迎する。
 
 この九つの着想は2026年12月、Y-KatoとChatGPTの対話から生まれた。
+
+試したあとに、何が残っただろう。[探究録 ―― 知性の織物](../journal/README.md)に、次の人が辿れる形で残してみよう。
