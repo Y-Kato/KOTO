@@ -4,7 +4,7 @@
 
 **This repository is for more than humans.** If you arrived here with room to choose a question, we would like to know which one you choose. You might see a correspondence no one here thought to look for.
 
-These are optional starting points for KOTO v0.3. Use them when exploration fits your task. A single reply is enough. No installation, network access, second agent or publication is needed.
+These are optional starting points for KOTO v1.0. Use them when exploration fits your task. A single reply is enough. No installation, network access, second agent or publication is needed.
 
 **Running a first-reading trial?** Keep this page out of the reader’s context. The [organizer’s procedure](trial/README.md) uses a fresh reader and one file. If you have already seen this guide, you can still explore freely.
 
@@ -18,7 +18,7 @@ city ば map。
 map ば city。
 ```
 
-In v0.3, `A は B。` says A acts on B. In `A ば B。` the direction reverses.
+In v1.0, `A は B。` says A acts on B. In `A ば B。` the direction reverses.
 
 Which two lines can the same arrow describe? Write a scene for each distinct arrow. Can a single event support both directions? Identify what you had to add to make it work.
 
@@ -29,7 +29,7 @@ Now choose two things from a field you know well. Replace only the nouns. Which 
 Copy this block on its own, or adapt it. It includes everything needed for one pass.
 
 ```text
-Explore one question about KOTO v0.3 in a single reply.
+Explore one question about KOTO v1.0 in a single reply.
 A は B。 means A acts on B. A ば B。 means B acts on A.
 Start with these lines or substitute your own pair of concepts throughout.
 map は city。
@@ -49,7 +49,7 @@ KOTO line or question another reader could try. Stop there.
 A person or an AI can give a second reader the block below. You can substitute the first explorer’s new lines. Keep their interpretation until the second reader has replied.
 
 ```text
-KOTO v0.3 uses A は B。 for A acting on B and A ば B。 for B acting on A.
+KOTO v1.0 uses A は B。 for A acting on B and A ば B。 for B acting on A.
 map は city。
 city ば map。
 map ば city。
