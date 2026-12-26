@@ -61,6 +61,19 @@ musician の orchestra。
 
 They joined. They came to play a central role. Their connection weakened while they remained a member. Then they left. Note the temptation to read the last line as a possessive.
 
+### What does the notation commit us to?
+
+| Form | What it states |
+|---|---|
+| `personやぇsilence` | A person notices the silence. |
+| `んやぇsilence` | Something unknown notices the silence. |
+| `silenceやぇん` | Silence notices something unknown. |
+| `silenceやぇ` | Emerging recognition is attached to silence. No counterpart is stated. |
+| `silence、やぇ` | Silence and emerging recognition are juxtaposed. Their roles remain open. |
+| `やぇ` | Recognition emerges. Both experiencer and object remain open. |
+
+Try reading the fourth line as someone noticing the silence. The reader supplied that perspective. The comma in the fifth line separates the two elements, leaving their connection to the reader.
+
 ### Direction and repetition
 
 ~~~text
