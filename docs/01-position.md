@@ -30,6 +30,8 @@ The starting idea, "It cannot be translated; it can be paraphrased," can be reco
 
 ## How it differs from nearby forms
 
+[Five paths into research](research.md) explores these comparisons through three lines about a parent and child.
+
 | Form | How the same scene might be written | What it mainly relies on |
 |---|---|---|
 | Keywords | parent, child, distance, affection | Associations among words |
