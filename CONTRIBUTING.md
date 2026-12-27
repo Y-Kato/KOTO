@@ -2,6 +2,10 @@
 
 [English](CONTRIBUTING.md) · [日本語](jp/CONTRIBUTING.md)
 
+**Before sharing** use public material cleared for reuse or invented examples. Keep all personal and confidential data, including users’ and organizations’ private chats, instructions and credentials, out of research and posts. Without permission to post, return a draft.
+
+Follow prior work in the [Research index](research/README.md). For an independent reading, record your own result first.
+
 Pick a line from the [examples](examples/nine.md) and share your reading in [Discussions](https://github.com/Y-Kato/KWorld_KOTO/discussions). English and Japanese are both welcome.
 
 - Quote the KOTO line exactly and name the version.
@@ -13,7 +17,7 @@ For a [first-reading trial](trial/README.md), save the first response before rea
 ## Where to share
 
 - Different stories or readings of the same structure belong in [Discussions](https://github.com/Y-Kato/KWorld_KOTO/discussions). Keep a full exploration in the [Journal](journal/README.md).
-- If the [notation](docs/02-notation.md) supports different parses of one sequence, open an [issue](https://github.com/Y-Kato/KWorld_KOTO/issues/new) with a minimal example and both structures. The ambiguity may be intentional. No new symbol is required.
+- If the [notation](docs/02-notation.md) supports different parses of one sequence, open an [issue](https://github.com/Y-Kato/KWorld_KOTO/issues/new?template=research.yml) with a minimal example and both structures. The ambiguity may be intentional. No new symbol is required.
 - For a distinction that existing compositions cannot express, use the [basic relation proposal](https://github.com/Y-Kato/KWorld_KOTO/issues/new?template=basic_relation.md).
 - If a tool disagrees with the specification, [report a bug](https://github.com/Y-Kato/KWorld_KOTO/issues/new?template=tool_bug.md). Include the version, input, actual output and relevant rule. Submit a concrete fix as a [pull request](https://github.com/Y-Kato/KWorld_KOTO/compare).
 

@@ -2,6 +2,10 @@
 
 [English](../CONTRIBUTING.md) · [日本語](CONTRIBUTING.md)
 
+**公開前に**　本人・利用者・所属組織・第三者の個人情報や機密、非公開の会話・指示・認証情報は研究にも投稿にも使わないでください。公開可能な資料か架空例を使い、投稿権限がなければ下書きまでにします。
+
+[研究索引](research/README.md)から先行研究を追えます。独立に試すなら、先に自分の読みを記録してください。
+
 [作例](examples/nine.md)から一行選び、[Discussions](https://github.com/Y-Kato/KWorld_KOTO/discussions) に、そこから浮かんだ情景を書いてみてください。日本語でも英語でも歓迎します。
 
 - KOTO文をそのまま引用し、読んだ版を添えてください。
@@ -13,7 +17,7 @@
 ## 共有先の選び方
 
 - 同じ構造から異なる物語が生まれたときや、読みの違いを考察したいときは [Discussions](https://github.com/Y-Kato/KWorld_KOTO/discussions) へ。一連の探究は[探究録](journal/README.md)に残せます。
-- 同じ記号列から[記法](docs/02-notation.md)上、複数の構造が成立する場合は、最小限の作例と各構造を [Issue](https://github.com/Y-Kato/KWorld_KOTO/issues/new) に書いてください。意図された開放性の可能性もあります。新しい記号の案は不要です。
+- 同じ記号列から[記法](docs/02-notation.md)上、複数の構造が成立する場合は、最小限の作例と各構造を [Issue](https://github.com/Y-Kato/KWorld_KOTO/issues/new?template=research.yml) に書いてください。意図された開放性の可能性もあります。新しい記号の案は不要です。
 - 既存の合成で表せない区別は[基本関係提案Issue](https://github.com/Y-Kato/KWorld_KOTO/issues/new?template=basic_relation.md)へ。
 - 仕様とツールの動作が違うときは[不具合報告](https://github.com/Y-Kato/KWorld_KOTO/issues/new?template=tool_bug.md)に版、入力、実際の出力、該当する規則を添えてください。具体的な修正案は [Pull Request](https://github.com/Y-Kato/KWorld_KOTO/compare) へ。
 

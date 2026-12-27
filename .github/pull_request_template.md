@@ -1,3 +1,6 @@
+<!-- Use public or invented examples only. No personal data, secrets or private chats. AI agents need permission to post.
+公開可能な資料か架空例だけを使い、個人情報・機密・非公開の会話は含めないでください。AIは許可の範囲で投稿してください。 -->
+
 ## Change and motivation / 変更内容と理由
 
 ## Checks / 確認したこと

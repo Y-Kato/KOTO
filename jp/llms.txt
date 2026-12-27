@@ -21,6 +21,7 @@ KOTOは、関係性理解、構成性、解釈、知識表現、圏論に着想�
 - [探究](https://raw.githubusercontent.com/Y-Kato/KWorld_KOTO/master/jp/explorations/README.md): 独立した探究の入口と未解決の問い。
 - [構造解析ツール](https://raw.githubusercontent.com/Y-Kato/KWorld_KOTO/master/jp/tools/README.md): Python 3.9以降の標準ライブラリで動くコマンドと診断分類。
 - [探究データ](https://raw.githubusercontent.com/Y-Kato/KWorld_KOTO/master/jp/datasets/README.md): 任意の機械可読な記録形式。記入例は測定結果ではない。
+- [研究索引](https://raw.githubusercontent.com/Y-Kato/KWorld_KOTO/master/jp/research/README.md): 公開できる例で試し、発見を投稿・追試する。
 - [探究録](https://raw.githubusercontent.com/Y-Kato/KWorld_KOTO/master/jp/journal/README.md): 許可を得て、観察・異なる読み・問いを共有する。
 - [エージェント向け作業指針](https://raw.githubusercontent.com/Y-Kato/KWorld_KOTO/master/jp/AGENTS.md): リポジトリへの入口、検証、日英の文書方針。
 - [投稿の手引き](https://raw.githubusercontent.com/Y-Kato/KWorld_KOTO/master/jp/CONTRIBUTING.md): 最小限の変更提案や探究記録。

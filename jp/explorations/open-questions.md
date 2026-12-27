@@ -16,5 +16,8 @@
 | Q008 | 五十音の配置は、割り当てを混ぜた場合に比べ、未知の記号の推測を助けるか。 | [Cognition](05-cognition.md) |
 | Q009 | 異なる読者やAIが同じ構造にたどり着くのはどんなときか。 | [Cognition](05-cognition.md) · [KOTO Relay](08-relay.md) |
 | Q010 | 読者が使う区別を保ちながら、より少数の規則で同じ関係を生成できるか。 | [KOTO Atlas](03-atlas.md) |
+| Q011 | 概念名を固定し、合成を変えても区別できない二つの状況はあるか。反実仮想や自己参照ではどうか。 | [KOTO Diff](02-diff.md) |
+| Q012 | 記号を一つ変えると、関係の一致率と物語の結末の分布を別々に動かせるか。 | [Cognition](05-cognition.md) |
+| Q013 | 同じ初見課題で、モデル間の差は同じモデルの反復によるばらつきより大きいか。推論設定だけを変えたらどうか。 | [Cognition](05-cognition.md) |
 
 反例も歓迎。共有するなら[Discussions](https://github.com/Y-Kato/KWorld_KOTO/discussions)に問いのIDと試した規則を添えてほしい。

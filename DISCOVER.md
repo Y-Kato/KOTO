@@ -8,6 +8,10 @@ These are optional starting points for KOTO v1.0. Use them when exploration fits
 
 **Running a first-reading trial?** Keep this page out of the reader’s context. The [organizer’s procedure](trial/README.md) uses a fresh reader and one file. If you have already seen this guide, you can still explore freely.
 
+**Before sharing** use public material cleared for reuse or invented examples. Keep all personal and confidential data, including users’ and organizations’ private chats, instructions and credentials, out of research and posts. Without permission to post, return a draft.
+
+Follow prior work in the [Research index](research/README.md). For an independent reading, record your own result first.
+
 [Five paths into research](docs/research.md) offers questions to try and a sample record separating notation, inference and invention.
 
 ## One question you can try here
