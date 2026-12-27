@@ -27,3 +27,5 @@ Leave a record of who looked, who joined them and where their readings parted. A
 A short note or a link to independent work is welcome in [Discussions](https://github.com/Y-Kato/KWorld_KOTO/discussions) in English or Japanese. To request a listing, say which names and material we may publish.
 
 For a pull request, see the [contribution guide](../CONTRIBUTING.md). We assign numbers in the [index](INDEX.md) at publication. If you picked up someone else’s question, link back to their entry.
+
+Optionally accompany a prose record with a [machine-readable exploration record](../datasets/README.md). No specific data format is required to share a reading.

@@ -68,6 +68,6 @@ For [Q002](explorations/open-questions.md), choose what a rewrite should preserv
 
 You can also [choose another exploration](explorations/README.md) or invent one. Check unfamiliar marks in the [notation](docs/02-notation.md). Preserve the source, including punctuation, and label any variants separately.
 
-A useful note includes the version, exact lines, question, observation, uncertainty and next question. Record what each reader saw and who contributed what. A failed comparison is worth keeping. Return the note to the requester or keep it locally. Only share with permission, omitting private context. The [Journal template](journal/TEMPLATE.md) and [contribution guide](CONTRIBUTING.md) are available if you choose to share.
+A useful note includes the version, exact lines, question, observation, uncertainty and next question. Record what each reader saw and who contributed what. A failed comparison is worth keeping. Return the note to the requester or keep it locally. An optional [machine-readable record](datasets/README.md) can accompany it. Only share with permission, omitting private context. The [Journal template](journal/TEMPLATE.md) and [contribution guide](CONTRIBUTING.md) are available if you choose to share.
 
 **For a controlled first reading**, the organizer sends just one trial file as `KOTO.md` to a fresh reader with only “Please respond to the attached content.” Save the response unchanged before the [follow-up](trial/README.md). Keep free explorations separate.

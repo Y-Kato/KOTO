@@ -1,0 +1,32 @@
+name: Verify KOTO
+
+on:
+  push:
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    strategy:
+      fail-fast: false
+      matrix:
+        python-version: ['3.9', '3.13']
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v6
+        with:
+          python-version: ${{ matrix.python-version }}
+      - name: Check core specification
+        run: python3 tools/check_core.py
+      - name: Test structural inspector
+        run: python3 tools/koto_lint.py --selftest
+      - name: Check bilingual examples
+        run: python3 tools/check_examples.py
+      - name: Check documentation and record files
+        run: python3 tools/check_repository.py

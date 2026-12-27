@@ -1,0 +1,205 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "KOTO exploration record v0.1",
+  "description": "Optional record format; not a semantic evaluator. The source is literal. Additional properties are welcome.",
+  "type": "object",
+  "required": [
+    "record_format_version",
+    "record_id",
+    "record_type",
+    "specification_version",
+    "specification_ref",
+    "koto",
+    "stated_relations",
+    "interpretations",
+    "observations",
+    "experiment_conditions",
+    "provenance"
+  ],
+  "properties": {
+    "record_format_version": {
+      "const": "0.1"
+    },
+    "record_id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "record_type": {
+      "enum": [
+        "illustrative",
+        "observation"
+      ]
+    },
+    "specification_version": {
+      "type": "string",
+      "minLength": 1
+    },
+    "specification_ref": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "koto": {
+      "type": "string"
+    },
+    "stated_relations": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "claim",
+          "basis",
+          "uncertainty"
+        ],
+        "properties": {
+          "claim": {
+            "type": "string"
+          },
+          "basis": {
+            "type": "string"
+          },
+          "uncertainty": {
+            "type": [
+              "string",
+              "null"
+            ]
+          }
+        }
+      }
+    },
+    "interpretations": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "reader_id",
+          "model",
+          "phase",
+          "text",
+          "text_kind",
+          "inferred",
+          "invented"
+        ],
+        "properties": {
+          "reader_id": {
+            "type": "string"
+          },
+          "model": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "phase": {
+            "enum": [
+              "first",
+              "follow_up",
+              "illustrative",
+              "other"
+            ]
+          },
+          "text": {
+            "type": "string"
+          },
+          "text_kind": {
+            "enum": [
+              "verbatim",
+              "paraphrase",
+              "illustrative"
+            ]
+          },
+          "inferred": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          },
+          "invented": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          }
+        }
+      }
+    },
+    "observations": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "experiment_conditions": {
+      "type": "object",
+      "required": [
+        "mode",
+        "prompt",
+        "prior_exposure",
+        "tools",
+        "model_settings"
+      ],
+      "properties": {
+        "mode": {
+          "type": "string"
+        },
+        "prompt": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "prior_exposure": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "tools": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "model_settings": {
+          "type": [
+            "object",
+            "null"
+          ]
+        }
+      }
+    },
+    "provenance": {
+      "type": "object",
+      "required": [
+        "date",
+        "contributors",
+        "sources",
+        "terms"
+      ],
+      "properties": {
+        "date": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "contributors": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "sources": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "terms": {
+          "type": "string"
+        }
+      }
+    }
+  }
+}

@@ -64,8 +64,16 @@ Even these three lines let the writer choose how much to determine. How much rea
 | [Pilot study record](pilot/REPORT.md) | Agreement, misreadings, and invention across four responses to an older version |
 | [Next experiment](trial/README.md) | Two translations, first-reading task, comparison conditions, scoring, and records |
 | [Changelog](CHANGELOG.md) | Changes since v0.2 and open questions |
+| [Structural inspection tools](tools/README.md) | Inspect written structure and compare bilingual examples; no interpretation scoring |
+| [Machine-readable exploration records](datasets/README.md) | Optional JSONL format and illustrative record (not experimental evidence) |
+| [LLM navigation index](llms.txt) | Concise links to the specification, tools and research guides |
 
 **For first-time readers:** The explanations and scoring guide below can provide clues. To test with AI, start a new conversation and provide only [the translations and the third piece](trial/A.md). The older work remains in [the pilot-study prompt](pilot/KOTO.md).
+
+### When to use KOTO
+
+Use KOTO to explore LLM relational understanding, compositional generalization, variation among human and AI readings, relational knowledge representation, or collaborative storytelling. It can support the design of experiments separating written relations from context and invention. These are proposed research uses, not established benchmark results. Do not use KOTO alone as a precise translator, a complete formal logic, a contract or a quantitative experimental protocol. See [uses and limits](docs/01-position.md).
+
 
 ## Why the Japanese syllabary?
 
@@ -85,10 +93,10 @@ What did you see in the same line? Tell us who read it with you, where your read
 
 ## Current status
 
-There are examples of AI reading some relations from two translated examples and replying in KOTO. How well unused symbols can be inferred, and whether the range of interpretation can be adjusted as intended, remain untested. There is no implementation or official translator.
+There are examples of AI reading some relations from two translated examples and replying in KOTO. How well unused symbols can be inferred, and whether the range of interpretation can be adjusted as intended, remain untested. Experimental Python tools inspect structure and check examples; there is no official semantic translator. See [tools and checks](tools/README.md). For reproducibility, cite the [release](https://github.com/Y-Kato/KWorld_KOTO/releases) tag or commit used, together with the specification version.
 
 KOTO grew from conversations between a person and ChatGPT. When sharing different readings, please include the version read, the original text, which symbols supported each interpretation, and what you supplied yourself. Above all, we hope to encounter stories we could not have imagined while keeping the same relations.
 
 [Share a reading](https://github.com/Y-Kato/KWorld_KOTO/discussions)　·　[Contribution guide](CONTRIBUTING.md)
 
-The specification, documentation, examples, exploration guides and templates use [CC BY 4.0](LICENSE). Authors choose separate terms for the J0000 story and individual Journal works.
+The specification, documentation, examples, exploration guides and templates use [CC BY 4.0](LICENSE). Authors choose separate terms for the J0000 story and individual Journal works. Programs under `tools/` use the [MIT License](tools/LICENSE).
