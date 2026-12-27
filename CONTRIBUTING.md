@@ -37,7 +37,7 @@ No exhaustive impossibility proof is expected. If you find another composition, 
 
 ### Specification pull requests
 
-If the gap persists, link the issue or include the three points above. Give the smallest rule change, the intended next version and the effect on existing works. Update the English document and its Japanese counterpart under `jp/` together. Preserve symbols, order and punctuation. When changing the basic table or examples, include the result of `python3 tools/check_core.py`. Typo fixes and creative submissions can skip the basic relation analysis.
+If the gap persists, link the issue or include the three points above. Give the smallest rule change, the intended next version and the effect on existing works. Update the English document and its Japanese counterpart under `jp/` together. Preserve symbols, order and punctuation. When changing the basic table or examples, include the results of the [structure checks](tools/README.md) (`check_core.py`, `koto_lint.py --selftest` and `check_examples.py`). Typo fixes and creative submissions can skip the basic relation analysis.
 
 ## Leave a Journal entry
 

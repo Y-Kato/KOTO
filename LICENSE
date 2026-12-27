@@ -25,4 +25,7 @@ If no terms are given, no permission for those works is granted here.
 This notice does not cover third-party material, quoted responses,
 separately supplied artwork, external projects or software.
 
+The machine-readable specification in spec/core-v1.0.json is covered by CC BY 4.0.
+Programs under tools/ use the MIT License (see tools/LICENSE).
+
 Japanese notice: jp/LICENSE

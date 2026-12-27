@@ -2,6 +2,12 @@
 
 ## Checks / 確認したこと
 
+<!-- For core or example changes, include results. / 基本表・用例の変更時は結果を記載してください。
+python3 tools/check_core.py
+python3 tools/koto_lint.py --selftest
+python3 tools/check_examples.py
+-->
+
 <!-- For a new basic relation only. Delete this section for other changes.
 基本関係を追加する場合のみ、以下を記入してください。それ以外は削除できます。 -->
 
