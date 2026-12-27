@@ -33,7 +33,7 @@ Write the following in `research/trials/YYYY-MM-DD-short-english-name/protocol.t
 - The question and why you chose it
 - Your prediction, and the result that would prove it wrong
 - Conditions, repetitions, reader model, exact prompt, KOTO version and commit
-- Classification guide and exclusion rules
+- Classification guide and exclusion rules, including how to count "unknown" when the reader adds an estimate
 
 Change one condition at a time. Use at most 8 readers in total. If there are two conditions, assign them now.
 
@@ -51,13 +51,14 @@ Start one `koto-reader` and send only: "Without using tools, list everything you
 - If it can see symbol definitions, the prediction or the scoring guide, stop the trial and report the cause.
 - If it can see something like the repository name, record that as a deviation and continue.
 - If it was able to use a tool, stop.
-- If `koto-reader` cannot be started, stop. Do not substitute an AI that is not isolated.
+- Start `koto-reader` in the foreground. It has no usable tools, so a background start is refused.
+- If it still cannot be started, stop. Do not substitute an AI that is not isolated.
 
 Do not count this reader in the results.
 
 ### 3. Collect readings
 
-- Start one new `koto-reader` for each file in `inputs/`. Send the sentence from the [procedure](../trial/README.md), followed by the text itself. Do not mention the file location, condition or purpose.
+- Start one new `koto-reader` in the foreground for each file in `inputs/`. Send the sentence from the [procedure](../trial/README.md), followed by the text itself. Do not mention the file location, condition or purpose.
 - Save each response to `responses/<id>.txt` without changing a character. If the hook is working, the same text is also in `.trial-run/captured/`. If the two differ, use the hook's copy.
 - If you planned a fixed follow-up question, ask every reader. Save the answers separately from the first responses.
 - Keep failed responses. If you repeat a reading, say so.
@@ -74,7 +75,7 @@ Copy each reading line by line into `readings.json`. Add no interpretation, and 
 python3 tools/trial_kit.py sheet $RUN
 ~~~
 
-Send only the contents of `sheet.txt` to `koto-scorer`. Save the numbers and labels in `scores.csv`.
+Start `koto-scorer` in the foreground and send it only the contents of `sheet.txt`. Save the numbers and labels in `scores.csv`.
 
 ~~~sh
 python3 tools/trial_kit.py tally $RUN

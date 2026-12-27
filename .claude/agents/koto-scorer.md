@@ -1,6 +1,6 @@
 ---
 name: koto-scorer
-description: Blind scorer for KOTO trials. Classifies readings without knowing the conditions. Start it only from the koto-trial skill.
+description: Blind scorer for KOTO trials. Classifies readings without knowing the conditions. Start it only from the koto-trial skill, in the foreground.
 model: opus
 tools: TaskList
 omitClaudeMd: true
