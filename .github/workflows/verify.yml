@@ -34,3 +34,5 @@ jobs:
         run: python3 tools/check_examples.py
       - name: Check documentation and record files
         run: python3 tools/check_repository.py
+      - name: Test trial bookkeeping
+        run: python3 tools/trial_kit.py selftest

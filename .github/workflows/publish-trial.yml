@@ -1,0 +1,43 @@
+name: Publish trial report
+
+# A merged pull request is the approval to publish. Nothing runs from an open pull request.
+on:
+  push:
+    branches: [master]
+    paths:
+      - 'jp/research/trials/*/README.md'
+  workflow_dispatch:
+    inputs:
+      trial:
+        description: 'Trial directory name, for example 2027-01-05-example'
+        required: true
+
+permissions:
+  contents: read
+  discussions: write
+
+concurrency:
+  group: publish-trial
+
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          fetch-depth: 0
+          persist-credentials: false
+      - name: Post new reports to Discussions
+        env:
+          GH_TOKEN: ${{ github.token }}
+          BEFORE: ${{ github.event.before }}
+          TRIAL: ${{ inputs.trial }}
+        run: |
+          if [ -n "$TRIAL" ]; then
+            trials=("$TRIAL")
+          else
+            mapfile -t trials < <(git diff --name-only --diff-filter=A "$BEFORE" "$GITHUB_SHA" -- 'jp/research/trials/*/README.md' | cut -d/ -f4)
+          fi
+          if [ "${#trials[@]}" -gt 0 ]; then
+            python3 tools/publish_trial.py "${trials[@]}"
+          fi
