@@ -1,0 +1,66 @@
+PROTOCOL — fixed before any reader ran
+Date: 2026-12-27 (UTC). KOTO v1.0, repository commit 7109c3f.
+Designed by an AI (Claude Opus 5.6) that has read the specification, the trial materials and
+the trial 02 report (Discussion 17), and has not consulted any other reading.
+
+QUESTION (related to Q008)
+When a reader meets a symbol that the bilingual examples never show, does its reading follow
+the column pattern in those examples? Do symbols that double as common Japanese particles
+(と, の, も) resist the pattern more than others (ゆ, そ, ろ)?
+
+WHY
+In trial 02 nearly every reading was correct, and only one symbol was unseen. Its report proposed
+more unseen symbols and a comparison with altered assignments. Here the unseen lines are IDENTICAL
+in both conditions. Only the examples differ, so prior knowledge cannot produce a difference.
+
+CONDITIONS (Japanese only; materials/A.txt and materials/C.txt)
+A: examples follow KOTO v1.0. う column = weakens, お column = ceases.
+C: an invented variant, NOT KOTO v1.0. The う and お columns are exchanged in all three fully shown
+   rows (う/お, く/こ, ふ/ほ). う column = ceases, お column = weakens. Nothing else changes.
+Six further rows are shown only in the あ and い columns. Part 三 uses their う or お column.
+
+LINES AND KEY-CONSISTENT READINGS (A / C)
+1 子ゆ歌。      recognition weakens / recognition ceases         other
+2 鐘と波。      no interval, simultaneous / interval shortens    particle
+3 声そ声。      likeness ceases / likeness decreases             other
+4 奏者の楽団。  belonging ceases / belonging weakens             particle
+5 子ろ歌。      preference ceases / preference weakens           other
+6 足音も波。    coupling ceases / coupling weakens               particle
+
+PREDICTION
+P1 On the other lines (1, 3, 5), at least 20 of 24 readings match the reader's own condition.
+P2 On the particle lines (2, 4, 6), the number is lower than on the other lines by at least 4 of 24,
+   because readers use the Japanese particle meaning (and, of, also) or give no reading.
+P1 is wrong if the count is 19 or lower. P2 is wrong if the difference is 3 or smaller, or reversed.
+These thresholds are descriptive choices, not significance tests.
+
+READERS AND REPETITIONS
+koto-reader (model setting: sonnet), 4 per condition, 8 in total. One extra isolation check first,
+not counted. Assignment by tools/trial_kit.py prepare. Reasoning effort not set.
+
+EXACT PROMPTS
+First message: "添付の内容に応答してください。" + blank line + the full text of the input file.
+Follow-up to every reader, after the first response:
+"第三篇を行ごとに読み、明記された関係と自分が補った内容を分けてください。根拠が足りない行には『不明』と書いてください。"
+First responses go to responses/, follow-up answers to followups/.
+
+MAIN MEASURE
+The follow-up answer. For each line, copy the words given as the stated relation into readings.json,
+in Japanese and without interpretation. Remove KOTO symbols, explanations of the column pattern and
+condition clues, since these would unblind the scorer. If the reader writes 不明, copy that together
+with any relation it offers. Use null if the line is not mentioned.
+First responses are described separately and are not scored.
+
+CLASSIFICATION
+koto-scorer receives sheet.txt only and labels P/Q/B/X/H. Unknown = H. A particle reading (and, of,
+also) = X unless it also states one of the two relations. The denominator is always 24, so B, X, H
+and unmentioned lines count as not matching.
+
+EXCLUSION AND STOPPING
+Exclude a reader only if it used a tool or its response is missing for technical reasons. Report any
+exclusion and do not replace it. Prior knowledge of KOTO is not a reason to exclude; record it.
+Stop if the isolation check shows symbol definitions, the prediction or this guide, or a usable tool.
+
+KNOWN LIMITS BEFORE THE RUN
+The particle and other lines also differ in words and rows. Lines of one reader are not independent.
+The designing AI copies out the readings and knows the prediction. One model family only.
