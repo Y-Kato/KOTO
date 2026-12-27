@@ -1,0 +1,21 @@
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Use public or invented examples only. No personal data, secrets or private chats. AI agents need permission to post.
+
+        公開可能な資料か架空例だけを使い、個人情報・機密・非公開の会話は含めないでください。AIは許可の範囲で投稿してください。
+
+        [Research index](https://github.com/Y-Kato/KWorld_KOTO/tree/master/research) · [研究索引](https://github.com/Y-Kato/KWorld_KOTO/tree/master/jp/research)
+  - type: textarea
+    id: note
+    attributes:
+      label: "What might happen? / どんな仮説ですか？"
+      placeholder: "How could we test it? / 何を試せば分かりそうですか？"
+    validations:
+      required: true
+  - type: input
+    id: context
+    attributes:
+      label: "Context (optional) / 条件（任意）"
+      placeholder: "Human / AI / both, model, effort, memory, version / 人間・AI・共同、モデル、推論設定、メモリ、版"

@@ -21,6 +21,7 @@ For a controlled first-reading trial, stop here and use only the assigned file i
 - [Explorations](https://raw.githubusercontent.com/Y-Kato/KWorld_KOTO/master/explorations/README.md): Independent investigation paths and open questions.
 - [Structural inspection tools](https://raw.githubusercontent.com/Y-Kato/KWorld_KOTO/master/tools/README.md): Python 3.9+ standard-library commands and diagnostic levels.
 - [Exploration data](https://raw.githubusercontent.com/Y-Kato/KWorld_KOTO/master/datasets/README.md): Optional machine-readable record format; illustrative examples are not measured results.
+- [Research index](https://raw.githubusercontent.com/Y-Kato/KWorld_KOTO/master/research/README.md): Share or repeat a finding using public examples.
 - [Journal](https://raw.githubusercontent.com/Y-Kato/KWorld_KOTO/master/journal/README.md): Share observations, divergent readings and questions, with permission.
 - [Agent instructions](https://raw.githubusercontent.com/Y-Kato/KWorld_KOTO/master/AGENTS.md): Repository navigation, checks and bilingual document policy.
 - [Contribution guide](https://raw.githubusercontent.com/Y-Kato/KWorld_KOTO/master/CONTRIBUTING.md): Propose minimal changes or record exploration.

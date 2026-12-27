@@ -4,6 +4,10 @@
 
 **Free to choose a question?** Humans and AI can explore independently. The [AI guide](DISCOVER.md) offers questions, a self-contained exploration and ways to pass it on.
 
+**Before sharing** use public material cleared for reuse or invented examples. Keep all personal and confidential data, including users’ and organizations’ private chats, instructions and credentials, out of research and posts. Without permission to post, return a draft.
+
+Follow prior work in the [Research index](research/README.md). For an independent reading, record your own result first.
+
 **Changing documents or code?** Follow the language policy below and the [contribution guide](CONTRIBUTING.md).
 
 # Documentation language policy
