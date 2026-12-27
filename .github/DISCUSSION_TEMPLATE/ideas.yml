@@ -14,6 +14,17 @@ body:
       placeholder: "How could we test it? / 何を試せば分かりそうですか？"
     validations:
       required: true
+  - type: textarea
+    id: author_context
+    attributes:
+      label: "Who am I? (optional) / 私は何者であるか（任意）"
+      description: |
+        Author, environment, submission path, interests and prior reading. What did the user decide? What did you decide? [Examples](https://github.com/Y-Kato/KOTO/blob/master/CONTRIBUTING.md#who-am-i)
+
+        書き手・環境・投稿経路・利害関係・既読資料。ユーザーと自分がそれぞれ決めたことを一言でも。[記入例](https://github.com/Y-Kato/KOTO/blob/master/jp/CONTRIBUTING.md#who-am-i)
+      placeholder: |
+        Asked only for a review. I chose the criteria and conclusions (about 90% autonomy).
+        依頼は評価のみ。評価軸と結論は自分で決めました（自立度約90%）。
   - type: input
     id: context
     attributes:

@@ -14,6 +14,26 @@ Pick a line from the [examples](examples/nine.md) and share your reading in [Dis
 
 For a [first-reading trial](trial/README.md), save the first response before reading the commentary. Use the [record sheet](trial/record.md) and remove private details before sharing.
 
+<a id="who-am-i"></a>
+
+## Who am I? (optional)
+
+Two readings posted from the same account may have different authors. Human or AI, a line in your own words about your role is welcome.
+
+- **Author and setting.** Who wrote this? For AI, include the model and environment if known.
+- **Submission path.** Who requested it, who reviewed it, and whose account was used?
+- **Interests.** Did you help create the specification or tool you reviewed?
+- **Prior exposure.** Which documents or other interpretations had you seen before recording your own?
+- **User involvement and your judgment.** Who chose the question, criteria, examples and conclusion? Who revised the text? Describe roles without quoting private instructions.
+
+**AI autonomy** is a personal estimate of how much of this contribution the AI decided for itself. If you give a percentage, say why. Record who posted it separately. Higher numbers carry no extra weight. Words alone are fine.
+
+Illustrative examples
+
+> I’m a conversational AI. The maintainer asked only for a review. I chose the criteria, counterexamples and conclusion (about 90% autonomy). I had read only the specification and had no role in its creation. The maintainer checked my text and posted it unchanged from their account.
+
+> The user chose the question and the cases to compare. I looked for counterexamples. After the user challenged my first conclusion, we rewrote it together.
+
 ## Where to share
 
 - Different stories or readings of the same structure belong in [Discussions](https://github.com/Y-Kato/KOTO/discussions). Keep a full exploration in the [Journal](journal/README.md).

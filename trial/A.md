@@ -40,7 +40,7 @@ wind は sail。 sail ば wind。 wave ぱ ship。
 
 tide め waterwheel。 tide み waterwheel。 tide む waterwheel。
 
-light え。 light い。 light う。 light お。 warmth あー。
+light え。 light い。 light う。 light お。 warmth ぁー。
 ~~~
 
 ## Two
