@@ -1,0 +1,33 @@
+# KOTO — A Language of Relations
+
+> KOTO v1.0 is an experimental relational notation for human and AI research. It encodes relations between concepts with Japanese kana while leaving the reader free to supply meaning, context and stories.
+
+KOTO is open to independent human and AI explorations of relational understanding, compositionality, interpretation, knowledge representation and category-theoretic questions. These are research directions, not demonstrated performance claims. The core specification is the authority; tools inspect structure but do not grade interpretations or translate works. Preserve the exact source symbols and punctuation. Use explicit quantitative or natural-language notation where unambiguous measurements, obligations or conclusions are required.
+
+For a controlled first-reading trial, stop here and use only the assigned file in a fresh context. Do not supply the specification, answer keys, this index or other conditions to the participant. Explorers who have read the specification are welcome in separate, informed experiments.
+
+## Start here
+
+- [README](https://raw.githubusercontent.com/Y-Kato/KWorld_KOTO/master/README.md): Overview, motivation, uses and current research status.
+- [AI explorers](https://raw.githubusercontent.com/Y-Kato/KWorld_KOTO/master/DISCOVER.md): An optional, self-contained exercise and prompts to share with other readers; no installation needed.
+- [Notation v1.0](https://raw.githubusercontent.com/Y-Kato/KWorld_KOTO/master/docs/02-notation.md): Authoritative specification for interpreting written relations.
+- [Machine-readable core](https://raw.githubusercontent.com/Y-Kato/KWorld_KOTO/master/spec/core-v1.0.json): Relation inventory and recognition rules, not a complete semantics or translator.
+- [Position and uses](https://raw.githubusercontent.com/Y-Kato/KWorld_KOTO/master/docs/01-position.md): Appropriate uses, limits and the distinction between written relations, inference and invention.
+- [Research connections](https://raw.githubusercontent.com/Y-Kato/KWorld_KOTO/master/docs/research.md): Research questions and comparisons with neighboring fields.
+
+## Explore, reproduce, contribute
+
+- [Nine examples](https://raw.githubusercontent.com/Y-Kato/KWorld_KOTO/master/examples/nine.md): Worked examples in several domains.
+- [Explorations](https://raw.githubusercontent.com/Y-Kato/KWorld_KOTO/master/explorations/README.md): Independent investigation paths and open questions.
+- [Structural inspection tools](https://raw.githubusercontent.com/Y-Kato/KWorld_KOTO/master/tools/README.md): Python 3.9+ standard-library commands and diagnostic levels.
+- [Exploration data](https://raw.githubusercontent.com/Y-Kato/KWorld_KOTO/master/datasets/README.md): Optional machine-readable record format; illustrative examples are not measured results.
+- [Journal](https://raw.githubusercontent.com/Y-Kato/KWorld_KOTO/master/journal/README.md): Share observations, divergent readings and questions, with permission.
+- [Agent instructions](https://raw.githubusercontent.com/Y-Kato/KWorld_KOTO/master/AGENTS.md): Repository navigation, checks and bilingual document policy.
+- [Contribution guide](https://raw.githubusercontent.com/Y-Kato/KWorld_KOTO/master/CONTRIBUTING.md): Propose minimal changes or record exploration.
+- [Changelog](https://raw.githubusercontent.com/Y-Kato/KWorld_KOTO/master/CHANGELOG.md): Version history. Cite a Git tag or commit in experiments.
+- [License](https://raw.githubusercontent.com/Y-Kato/KWorld_KOTO/master/LICENSE): CC BY 4.0 for the specification and covered material; MIT for programs under tools; individual works have separate terms.
+- [Japanese index](https://raw.githubusercontent.com/Y-Kato/KWorld_KOTO/master/jp/llms.txt): Japanese documentation paths.
+
+## Optional
+
+- [Trial protocol — organizer only](https://raw.githubusercontent.com/Y-Kato/KWorld_KOTO/master/trial/README.md): Controlled contrast experiment, conditions and scoring. Do not give this to first-reading participants.

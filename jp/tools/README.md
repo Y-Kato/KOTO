@@ -10,6 +10,7 @@
 python3 tools/check_core.py
 python3 tools/koto_lint.py --selftest
 python3 tools/check_examples.py
+python3 tools/check_repository.py
 python3 tools/koto_lint.py "よらー。"
 python3 tools/koto_lint.py --json "わ親き子をはわ親り子を"
 ~~~
@@ -29,3 +30,7 @@ python3 tools/koto_lint.py --json "わ親き子をはわ親り子を"
 ## 作例の照合
 
 `python3 tools/check_examples.py` で英日のMarkdownを照合します。仮名を含むインラインコードと `text` ブロックを対象に、記号の並びと概念語の反復を比較します。構文エラーの検査はブロックのみです。旧試行の pilot と指示文を含む DISCOVER は除外します。ルートのREADMEと位置づけの文書はインラインの件数が異なる場合、ブロックだけを比較します。概念語の訳が適切かどうかは判定できません。
+
+## リポジトリの検証
+
+`python3 tools/check_repository.py` は対になる文書、通常のMarkdownのローカルリンク先（アンカーや外部の到達性を除く）、記入例の基本構文と必須項目を確認します。JSON Schema全体の検証や意味の判定はしません。GitHub Actionsではpush、プルリクエスト時に4つの検証を実行します。

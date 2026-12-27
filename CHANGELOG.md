@@ -9,6 +9,8 @@ The [v0.3 archive](https://github.com/Y-Kato/KWorld_KOTO/tree/308734fce98c8cd940
 - Adopted the nine-by-five table and distinguished principles, symbols, techniques and emergent expressions. No new basic symbols were added.
 - Clarified temporal direction and the two missing vowel slots. Compared unknown relations, inquiry and juxtaposition using the same terms.
 - Corrected duration marks, small kana and script changes in English. Run `python3 tools/check_core.py` at the repository root to check the shared data and bilingual examples.
+- Added the experimental structural inspector and bilingual example checker. Programs under `tools/` use MIT; these tools do not determine valid meanings.
+- Added an LLM navigation index, automated repository checks, explicit research-use guidance and an optional machine-readable exploration-record format. These are tooling and documentation improvements, not changes to the language or evidence of experimental performance.
 
 ## v0.3 draft · December 26, 2026
 

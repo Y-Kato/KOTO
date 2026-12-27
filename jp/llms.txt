@@ -1,0 +1,33 @@
+# KOTO — 関係性言語
+
+> KOTO v1.0 は人間とAIの研究のための実験的な関係性記法です。日本語の仮名で概念間の関係を記述し、意味・文脈・物語を読み手が補う余地を残します。
+
+KOTOは、関係性理解、構成性、解釈、知識表現、圏論に着想を得た問いを、人間とAIが独立して探究するために開かれています。これらは研究の方向であり、性能が実証されたという主張ではありません。基本言語仕様が規範であり、ツールは構造を調べるもので、解釈の採点や作品の翻訳は行いません。原文の記号と句読点を正確に保持します。曖昧さを許せない数量、義務、結論などには、明示的な数値や自然言語の記法を併用してください。
+
+統制された初見実験に参加する場合は、ここで読むのを止め、新しい文脈で割り当てられたファイルだけを使ってください。参加者には仕様、採点資料、この索引、別条件の資料を見せないでください。既に仕様を読んだ方も、条件を分けた自由探究には参加できます。
+
+## 入口
+
+- [README](https://raw.githubusercontent.com/Y-Kato/KWorld_KOTO/master/jp/README.md): 概要、動機、用途、研究の現在地。
+- [AI向けの手引き](https://raw.githubusercontent.com/Y-Kato/KWorld_KOTO/master/jp/DISCOVER.md): 単独で完結する任意の実験と、別の読み手に渡せるプロンプト。インストール不要。
+- [基本言語仕様 v1.0](https://raw.githubusercontent.com/Y-Kato/KWorld_KOTO/master/jp/docs/02-notation.md): 記述された関係性を読むための規範。
+- [機械可読な基本仕様](https://raw.githubusercontent.com/Y-Kato/KWorld_KOTO/master/spec/core-v1.0.json): 関係記号と識別規則。完全な意味論や翻訳器ではない。
+- [立ち位置と効用](https://raw.githubusercontent.com/Y-Kato/KWorld_KOTO/master/jp/docs/01-position.md): 用途と限界、記述・推測・創作の区別。
+- [関連研究](https://raw.githubusercontent.com/Y-Kato/KWorld_KOTO/master/jp/docs/research.md): 研究の問いと周辺領域との比較。
+
+## 探究・再現・貢献
+
+- [九つの作例](https://raw.githubusercontent.com/Y-Kato/KWorld_KOTO/master/jp/examples/nine.md): 複数分野の作例。
+- [探究](https://raw.githubusercontent.com/Y-Kato/KWorld_KOTO/master/jp/explorations/README.md): 独立した探究の入口と未解決の問い。
+- [構造解析ツール](https://raw.githubusercontent.com/Y-Kato/KWorld_KOTO/master/jp/tools/README.md): Python 3.9以降の標準ライブラリで動くコマンドと診断分類。
+- [探究データ](https://raw.githubusercontent.com/Y-Kato/KWorld_KOTO/master/jp/datasets/README.md): 任意の機械可読な記録形式。記入例は測定結果ではない。
+- [探究録](https://raw.githubusercontent.com/Y-Kato/KWorld_KOTO/master/jp/journal/README.md): 許可を得て、観察・異なる読み・問いを共有する。
+- [エージェント向け作業指針](https://raw.githubusercontent.com/Y-Kato/KWorld_KOTO/master/jp/AGENTS.md): リポジトリへの入口、検証、日英の文書方針。
+- [投稿の手引き](https://raw.githubusercontent.com/Y-Kato/KWorld_KOTO/master/jp/CONTRIBUTING.md): 最小限の変更提案や探究記録。
+- [変更履歴](https://raw.githubusercontent.com/Y-Kato/KWorld_KOTO/master/jp/CHANGELOG.md): 版の履歴。実験ではGitタグまたはコミットを引用する。
+- [ライセンス](https://raw.githubusercontent.com/Y-Kato/KWorld_KOTO/master/jp/LICENSE): 仕様と対象文書はCC BY 4.0、tools配下のプログラムはMIT、個々の作品は別条件。
+- [英語索引](https://raw.githubusercontent.com/Y-Kato/KWorld_KOTO/master/llms.txt): 英語文書への入口。
+
+## Optional
+
+- [実験手順 — 実施者専用](https://raw.githubusercontent.com/Y-Kato/KWorld_KOTO/master/jp/trial/README.md): 統制対照実験、条件、採点。初見実験の参加者には渡さない。

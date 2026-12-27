@@ -10,6 +10,7 @@ Run from the repository root with Python 3.9+ and its standard library.
 python3 tools/check_core.py
 python3 tools/koto_lint.py --selftest
 python3 tools/check_examples.py
+python3 tools/check_repository.py
 python3 tools/koto_lint.py "よらー。"
 python3 tools/koto_lint.py --json "わ親き子をはわ親り子を"
 ~~~
@@ -29,3 +30,7 @@ The inspector does not expand repetitions or enumerate every parse. It assigns n
 ## Comparing examples
 
 Run `python3 tools/check_examples.py` to compare paired Markdown examples. It checks notation and repeated concepts in inline code containing kana and in fenced `text` blocks. Only blocks are checked for structural errors. The pilot and DISCOVER prompts are excluded. In the main README and the position essay, only blocks are compared if inline counts differ. A match cannot establish that concept words were translated correctly.
+
+## Repository checks
+
+`python3 tools/check_repository.py` checks paired documentation, ordinary local Markdown link targets (not anchors or external availability), and basic syntax and required fields of the illustrative record. It does not fully validate the JSON Schema or judge meanings. GitHub Actions runs all four checks on pushes and pull requests.
