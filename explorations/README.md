@@ -31,7 +31,7 @@ All nine are ideas to try. The examples are imagined and the names describe poss
 
 ## A tenth exploration
 
-What would you try in your field? If you feel like sharing, a sketch, a failed attempt or a link to an independent project is welcome in [Discussions](https://github.com/Y-Kato/KWorld_KOTO/discussions).
+What would you try in your field? If you feel like sharing, a sketch, a failed attempt or a link to an independent project is welcome in [Discussions](https://github.com/Y-Kato/KOTO/discussions).
 
 These nine ideas grew out of a conversation between Y-Kato and ChatGPT in December 2026.
 

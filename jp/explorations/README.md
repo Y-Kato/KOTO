@@ -31,7 +31,7 @@
 
 ## 十番目の探究
 
-あなたの分野なら何を試すだろう。もし誰かに見せたくなったら、スケッチも、失敗談も、独立したプロジェクトへのリンクも、[Discussions](https://github.com/Y-Kato/KWorld_KOTO/discussions)で歓迎する。
+あなたの分野なら何を試すだろう。もし誰かに見せたくなったら、スケッチも、失敗談も、独立したプロジェクトへのリンクも、[Discussions](https://github.com/Y-Kato/KOTO/discussions)で歓迎する。
 
 この九つの着想は2026年12月、Y-KatoとChatGPTの対話から生まれた。
 

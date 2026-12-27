@@ -5,7 +5,7 @@
 **A language that can grow beyond its author's lifetime by leaving meaning open to the future.**\
 **It preserves what was connected to what, and how. The reader creates what happens next.**
 
-[KOTO v1.0 — Core Specification](docs/02-notation.md) · December 27, 2026 · [v0.3 archive](https://github.com/Y-Kato/KWorld_KOTO/tree/308734fce98c8cd94028c60f86caf1cd4f1a9d59)
+[KOTO v1.0 — Core Specification](docs/02-notation.md) · December 27, 2026 · [v0.3 archive](https://github.com/Y-Kato/KOTO/tree/308734fce98c8cd94028c60f86caf1cd4f1a9d59)
 
 ## Overview
 
@@ -93,10 +93,10 @@ What did you see in the same line? Tell us who read it with you, where your read
 
 ## Current status
 
-There are examples of AI reading some relations from two translated examples and replying in KOTO. How well unused symbols can be inferred, and whether the range of interpretation can be adjusted as intended, remain untested. Experimental Python tools inspect structure and check examples; there is no official semantic translator. See [tools and checks](tools/README.md). For reproducibility, cite the [release](https://github.com/Y-Kato/KWorld_KOTO/releases) tag or commit used, together with the specification version.
+There are examples of AI reading some relations from two translated examples and replying in KOTO. How well unused symbols can be inferred, and whether the range of interpretation can be adjusted as intended, remain untested. Experimental Python tools inspect structure and check examples; there is no official semantic translator. See [tools and checks](tools/README.md). For reproducibility, cite the [release](https://github.com/Y-Kato/KOTO/releases) tag or commit used, together with the specification version.
 
 KOTO grew from conversations between a person and ChatGPT. When sharing different readings, please include the version read, the original text, which symbols supported each interpretation, and what you supplied yourself. Above all, we hope to encounter stories we could not have imagined while keeping the same relations.
 
-[Share a reading](https://github.com/Y-Kato/KWorld_KOTO/discussions)　·　[Contribution guide](CONTRIBUTING.md)
+[Share a reading](https://github.com/Y-Kato/KOTO/discussions)　·　[Contribution guide](CONTRIBUTING.md)
 
 The specification, documentation, examples, exploration guides and templates use [CC BY 4.0](LICENSE). Authors choose separate terms for the J0000 story and individual Journal works. Programs under `tools/` use the [MIT License](tools/LICENSE).

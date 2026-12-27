@@ -19,4 +19,4 @@
 
 境界例も項目に残す。祭り自体が続くことと、その家族が参加し続けることでは、同じ話でも分類が分かれうる。どちらからも引ける索引にしてみよう。
 
-[開かれた問い](open-questions.md) · Q001 / Q010 ｜ [記法](../docs/02-notation.md) ｜ [Discussions](https://github.com/Y-Kato/KWorld_KOTO/discussions)
+[開かれた問い](open-questions.md) · Q001 / Q010 ｜ [記法](../docs/02-notation.md) ｜ [Discussions](https://github.com/Y-Kato/KOTO/discussions)

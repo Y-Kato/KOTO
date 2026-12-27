@@ -18,4 +18,4 @@ Give the story alone to a first reader to encode. A second sees only that KOTO a
 
 At each handoff track separation, the direction of affection and the clocks separately. Ask two readers to mark uncertain cases. If clocks disappear and return, keep that distinct from uninterrupted transmission. What else could have brought them back?
 
-[Open questions](open-questions.md) · Q005 / Q009 ｜ [Notation](../docs/02-notation.md) ｜ [Discussions](https://github.com/Y-Kato/KWorld_KOTO/discussions)
+[Open questions](open-questions.md) · Q005 / Q009 ｜ [Notation](../docs/02-notation.md) ｜ [Discussions](https://github.com/Y-Kato/KOTO/discussions)

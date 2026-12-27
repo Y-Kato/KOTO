@@ -18,4 +18,4 @@
 
 直接の対応で血縁を追うと、方言の代わりに祖母を選ぶかもしれない。変わったのは経路か、基準か。この例の全項で一致しても、圏として扱うには対象や恒等射の定め方、合成で閉じることなどを別途吟味する必要がある。
 
-[開かれた問い](open-questions.md) · Q003 / Q004 / Q005 ｜ [記法](../docs/02-notation.md) ｜ [Discussions](https://github.com/Y-Kato/KWorld_KOTO/discussions)
+[開かれた問い](open-questions.md) · Q003 / Q004 / Q005 ｜ [記法](../docs/02-notation.md) ｜ [Discussions](https://github.com/Y-Kato/KOTO/discussions)

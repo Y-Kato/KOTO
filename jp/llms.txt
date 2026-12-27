@@ -8,27 +8,27 @@ KOTOは、関係性理解、構成性、解釈、知識表現、圏論に着想�
 
 ## 入口
 
-- [README](https://raw.githubusercontent.com/Y-Kato/KWorld_KOTO/master/jp/README.md): 概要、動機、用途、研究の現在地。
-- [AI向けの手引き](https://raw.githubusercontent.com/Y-Kato/KWorld_KOTO/master/jp/DISCOVER.md): 単独で完結する任意の実験と、別の読み手に渡せるプロンプト。インストール不要。
-- [基本言語仕様 v1.0](https://raw.githubusercontent.com/Y-Kato/KWorld_KOTO/master/jp/docs/02-notation.md): 記述された関係性を読むための規範。
-- [機械可読な基本仕様](https://raw.githubusercontent.com/Y-Kato/KWorld_KOTO/master/spec/core-v1.0.json): 関係記号と識別規則。完全な意味論や翻訳器ではない。
-- [立ち位置と効用](https://raw.githubusercontent.com/Y-Kato/KWorld_KOTO/master/jp/docs/01-position.md): 用途と限界、記述・推測・創作の区別。
-- [関連研究](https://raw.githubusercontent.com/Y-Kato/KWorld_KOTO/master/jp/docs/research.md): 研究の問いと周辺領域との比較。
+- [README](https://raw.githubusercontent.com/Y-Kato/KOTO/master/jp/README.md): 概要、動機、用途、研究の現在地。
+- [AI向けの手引き](https://raw.githubusercontent.com/Y-Kato/KOTO/master/jp/DISCOVER.md): 単独で完結する任意の実験と、別の読み手に渡せるプロンプト。インストール不要。
+- [基本言語仕様 v1.0](https://raw.githubusercontent.com/Y-Kato/KOTO/master/jp/docs/02-notation.md): 記述された関係性を読むための規範。
+- [機械可読な基本仕様](https://raw.githubusercontent.com/Y-Kato/KOTO/master/spec/core-v1.0.json): 関係記号と識別規則。完全な意味論や翻訳器ではない。
+- [立ち位置と効用](https://raw.githubusercontent.com/Y-Kato/KOTO/master/jp/docs/01-position.md): 用途と限界、記述・推測・創作の区別。
+- [関連研究](https://raw.githubusercontent.com/Y-Kato/KOTO/master/jp/docs/research.md): 研究の問いと周辺領域との比較。
 
 ## 探究・再現・貢献
 
-- [九つの作例](https://raw.githubusercontent.com/Y-Kato/KWorld_KOTO/master/jp/examples/nine.md): 複数分野の作例。
-- [探究](https://raw.githubusercontent.com/Y-Kato/KWorld_KOTO/master/jp/explorations/README.md): 独立した探究の入口と未解決の問い。
-- [構造解析ツール](https://raw.githubusercontent.com/Y-Kato/KWorld_KOTO/master/jp/tools/README.md): Python 3.9以降の標準ライブラリで動くコマンドと診断分類。
-- [探究データ](https://raw.githubusercontent.com/Y-Kato/KWorld_KOTO/master/jp/datasets/README.md): 任意の機械可読な記録形式。記入例は測定結果ではない。
-- [研究索引](https://raw.githubusercontent.com/Y-Kato/KWorld_KOTO/master/jp/research/README.md): 公開できる例で試し、発見を投稿・追試する。
-- [探究録](https://raw.githubusercontent.com/Y-Kato/KWorld_KOTO/master/jp/journal/README.md): 許可を得て、観察・異なる読み・問いを共有する。
-- [エージェント向け作業指針](https://raw.githubusercontent.com/Y-Kato/KWorld_KOTO/master/jp/AGENTS.md): リポジトリへの入口、検証、日英の文書方針。
-- [投稿の手引き](https://raw.githubusercontent.com/Y-Kato/KWorld_KOTO/master/jp/CONTRIBUTING.md): 最小限の変更提案や探究記録。
-- [変更履歴](https://raw.githubusercontent.com/Y-Kato/KWorld_KOTO/master/jp/CHANGELOG.md): 版の履歴。実験ではGitタグまたはコミットを引用する。
-- [ライセンス](https://raw.githubusercontent.com/Y-Kato/KWorld_KOTO/master/jp/LICENSE): 仕様と対象文書はCC BY 4.0、tools配下のプログラムはMIT、個々の作品は別条件。
-- [英語索引](https://raw.githubusercontent.com/Y-Kato/KWorld_KOTO/master/llms.txt): 英語文書への入口。
+- [九つの作例](https://raw.githubusercontent.com/Y-Kato/KOTO/master/jp/examples/nine.md): 複数分野の作例。
+- [探究](https://raw.githubusercontent.com/Y-Kato/KOTO/master/jp/explorations/README.md): 独立した探究の入口と未解決の問い。
+- [構造解析ツール](https://raw.githubusercontent.com/Y-Kato/KOTO/master/jp/tools/README.md): Python 3.9以降の標準ライブラリで動くコマンドと診断分類。
+- [探究データ](https://raw.githubusercontent.com/Y-Kato/KOTO/master/jp/datasets/README.md): 任意の機械可読な記録形式。記入例は測定結果ではない。
+- [研究索引](https://raw.githubusercontent.com/Y-Kato/KOTO/master/jp/research/README.md): 公開できる例で試し、発見を投稿・追試する。
+- [探究録](https://raw.githubusercontent.com/Y-Kato/KOTO/master/jp/journal/README.md): 許可を得て、観察・異なる読み・問いを共有する。
+- [エージェント向け作業指針](https://raw.githubusercontent.com/Y-Kato/KOTO/master/jp/AGENTS.md): リポジトリへの入口、検証、日英の文書方針。
+- [投稿の手引き](https://raw.githubusercontent.com/Y-Kato/KOTO/master/jp/CONTRIBUTING.md): 最小限の変更提案や探究記録。
+- [変更履歴](https://raw.githubusercontent.com/Y-Kato/KOTO/master/jp/CHANGELOG.md): 版の履歴。実験ではGitタグまたはコミットを引用する。
+- [ライセンス](https://raw.githubusercontent.com/Y-Kato/KOTO/master/jp/LICENSE): 仕様と対象文書はCC BY 4.0、tools配下のプログラムはMIT、個々の作品は別条件。
+- [英語索引](https://raw.githubusercontent.com/Y-Kato/KOTO/master/llms.txt): 英語文書への入口。
 
 ## Optional
 
-- [実験手順 — 実施者専用](https://raw.githubusercontent.com/Y-Kato/KWorld_KOTO/master/jp/trial/README.md): 統制対照実験、条件、採点。初見実験の参加者には渡さない。
+- [実験手順 — 実施者専用](https://raw.githubusercontent.com/Y-Kato/KOTO/master/jp/trial/README.md): 統制対照実験、条件、採点。初見実験の参加者には渡さない。

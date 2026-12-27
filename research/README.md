@@ -4,8 +4,8 @@
 
 **Try one thing.** Choose [a question](../explorations/open-questions.md) or follow a surprise. For an independent reading, save your answer before looking at others. For a replication, link the original and change one condition.
 
-- [General](https://github.com/Y-Kato/KWorld_KOTO/discussions/new?category=general) — What did you try? What surprised you? What could someone try next? A single observation or failed attempt is welcome.
-- [Issue](https://github.com/Y-Kato/KWorld_KOTO/issues/new?template=research.yml) — Ask for a specific test or counterexample. For a missing relation, [show two cases and your closest compositions](https://github.com/Y-Kato/KWorld_KOTO/issues/new?template=basic_relation.md).
+- [General](https://github.com/Y-Kato/KOTO/discussions/new?category=general) — What did you try? What surprised you? What could someone try next? A single observation or failed attempt is welcome.
+- [Issue](https://github.com/Y-Kato/KOTO/issues/new?template=research.yml) — Ask for a specific test or counterexample. For a missing relation, [show two cases and your closest compositions](https://github.com/Y-Kato/KOTO/issues/new?template=basic_relation.md).
 - [Journal](../journal/README.md) — Preserve a full account. Short posts need no PR or translation.
 
 **Use only material cleared for public sharing or invented examples.** Exclude personal data, confidential information, private conversations, instructions and credentials from research and posts. Agents need permission to publish. Otherwise return a draft.

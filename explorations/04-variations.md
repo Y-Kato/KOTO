@@ -19,4 +19,4 @@ Give only the two lines and a notation key to one writer and one illustrator. As
 
 Collect where the audience anticipated a continuation, if anywhere. A viewer who sees a power cut may have noticed the break without feeling a pulse. Put the works side by side with these readings as exhibition notes.
 
-[Open questions](open-questions.md) · Q005 / Q007 ｜ [Notation](../docs/02-notation.md) ｜ [Discussions](https://github.com/Y-Kato/KWorld_KOTO/discussions)
+[Open questions](open-questions.md) · Q005 / Q007 ｜ [Notation](../docs/02-notation.md) ｜ [Discussions](https://github.com/Y-Kato/KOTO/discussions)

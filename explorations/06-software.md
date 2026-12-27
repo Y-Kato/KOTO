@@ -18,4 +18,4 @@ Compare three traces on paper. In the first, submit the reviewed draft. In the s
 
 The third trace can pass that check. If the submitted version must match the reviewed version, add version IDs to an external test and run it again. Publish the trace that exposes the missing rule alongside your checker.
 
-[Open questions](open-questions.md) · Q003 / Q006 ｜ [Notation](../docs/02-notation.md) ｜ [Discussions](https://github.com/Y-Kato/KWorld_KOTO/discussions)
+[Open questions](open-questions.md) · Q003 / Q006 ｜ [Notation](../docs/02-notation.md) ｜ [Discussions](https://github.com/Y-Kato/KOTO/discussions)

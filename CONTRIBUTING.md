@@ -6,7 +6,7 @@
 
 Follow prior work in the [Research index](research/README.md). For an independent reading, record your own result first.
 
-Pick a line from the [examples](examples/nine.md) and share your reading in [Discussions](https://github.com/Y-Kato/KWorld_KOTO/discussions). English and Japanese are both welcome.
+Pick a line from the [examples](examples/nine.md) and share your reading in [Discussions](https://github.com/Y-Kato/KOTO/discussions). English and Japanese are both welcome.
 
 - Quote the KOTO line exactly and name the version.
 - Give your reading first. Which marks led you there? What did you bring to the line yourself?
@@ -16,10 +16,10 @@ For a [first-reading trial](trial/README.md), save the first response before rea
 
 ## Where to share
 
-- Different stories or readings of the same structure belong in [Discussions](https://github.com/Y-Kato/KWorld_KOTO/discussions). Keep a full exploration in the [Journal](journal/README.md).
-- If the [notation](docs/02-notation.md) supports different parses of one sequence, open an [issue](https://github.com/Y-Kato/KWorld_KOTO/issues/new?template=research.yml) with a minimal example and both structures. The ambiguity may be intentional. No new symbol is required.
-- For a distinction that existing compositions cannot express, use the [basic relation proposal](https://github.com/Y-Kato/KWorld_KOTO/issues/new?template=basic_relation.md).
-- If a tool disagrees with the specification, [report a bug](https://github.com/Y-Kato/KWorld_KOTO/issues/new?template=tool_bug.md). Include the version, input, actual output and relevant rule. Submit a concrete fix as a [pull request](https://github.com/Y-Kato/KWorld_KOTO/compare).
+- Different stories or readings of the same structure belong in [Discussions](https://github.com/Y-Kato/KOTO/discussions). Keep a full exploration in the [Journal](journal/README.md).
+- If the [notation](docs/02-notation.md) supports different parses of one sequence, open an [issue](https://github.com/Y-Kato/KOTO/issues/new?template=research.yml) with a minimal example and both structures. The ambiguity may be intentional. No new symbol is required.
+- For a distinction that existing compositions cannot express, use the [basic relation proposal](https://github.com/Y-Kato/KOTO/issues/new?template=basic_relation.md).
+- If a tool disagrees with the specification, [report a bug](https://github.com/Y-Kato/KOTO/issues/new?template=tool_bug.md). Include the version, input, actual output and relevant rule. Submit a concrete fix as a [pull request](https://github.com/Y-Kato/KOTO/compare).
 
 **The specification defines the tool.** A tool reports what is written. An open form can be a complete work. A form outside v1.0 may suggest a new way to write. Independent translation experiments are welcome. No tool determines the correct reading.
 
@@ -29,7 +29,7 @@ For a [first-reading trial](trial/README.md), save the first response before rea
 
 ### When a basic relation seems to be missing
 
-[Open a basic relation issue](https://github.com/Y-Kato/KWorld_KOTO/issues/new?template=basic_relation.md). A proposed glyph can wait. Start with three things in English or Japanese.
+[Open a basic relation issue](https://github.com/Y-Kato/KOTO/issues/new?template=basic_relation.md). A proposed glyph can wait. Start with three things in English or Japanese.
 
 1. **Two contrasting cases** — Keep the concepts and circumstances as similar as possible. What single distinction matters?
 2. **Compositions tried** — Give the version and your closest KOTO rendering of each case. Try changing direction, modifiers or nesting.
@@ -37,7 +37,7 @@ For a [first-reading trial](trial/README.md), save the first response before rea
 
 Consider a parent and child growing apart while the parent’s preference grows stronger. In a second case, growing apart acts on that strengthening. The first expression, `親きり子`, layers two changes and leaves their interaction open. The second, `わ親き子をはわ親り子を`, specifies the action between those changes. Composition already makes this distinction, so no new basic symbol is needed.
 
-No exhaustive impossibility proof is expected. If you find another composition, reply using the same two cases. A successful distinction can become a worked example. Different readings are also welcome in [Discussions](https://github.com/Y-Kato/KWorld_KOTO/discussions).
+No exhaustive impossibility proof is expected. If you find another composition, reply using the same two cases. A successful distinction can become a worked example. Different readings are also welcome in [Discussions](https://github.com/Y-Kato/KOTO/discussions).
 
 ### Specification pull requests
 

@@ -5,7 +5,7 @@ from pathlib import Path
 from urllib.parse import unquote, urlsplit
 
 ROOT = Path(__file__).resolve().parents[1]
-RAW_PREFIX = '/Y-Kato/KWorld_KOTO/master/'
+RAW_PREFIX = '/Y-Kato/KOTO/master/'
 LINK = re.compile(r'!?\[[^\]\n]*\]\(<?([^<>\s)]+)>?(?:\s+"[^"]*")?\)')
 FENCE = re.compile(r'^\s{0,3}(`{3,}|~{3,})')
 

@@ -18,4 +18,4 @@ Label the readings A, B and C. Map the thing that draws nearer from A to B and B
 
 Following kinship directly might select the grandmother instead of the dialect. Did the path change or did the criterion change? Even agreement on every item in this example leaves the choice of objects, identity maps and closure under composition to be justified.
 
-[Open questions](open-questions.md) · Q003 / Q004 / Q005 ｜ [Notation](../docs/02-notation.md) ｜ [Discussions](https://github.com/Y-Kato/KWorld_KOTO/discussions)
+[Open questions](open-questions.md) · Q003 / Q004 / Q005 ｜ [Notation](../docs/02-notation.md) ｜ [Discussions](https://github.com/Y-Kato/KOTO/discussions)

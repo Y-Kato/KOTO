@@ -5,7 +5,7 @@
 **意味を未来に委ねることで、書き手の寿命を超えて成長する言語。**\
 **何と何が、どう結びついていたかを残す。その先の物語は、読む側がつくる。**
 
-[KOTO v1.0 — 基本言語仕様](docs/02-notation.md) · 2026年12月27日 · [創生期の記録 v0.3](https://github.com/Y-Kato/KWorld_KOTO/tree/308734fce98c8cd94028c60f86caf1cd4f1a9d59/jp)
+[KOTO v1.0 — 基本言語仕様](docs/02-notation.md) · 2026年12月27日 · [創生期の記録 v0.3](https://github.com/Y-Kato/KOTO/tree/308734fce98c8cd94028c60f86caf1cd4f1a9d59/jp)
 
 ## 概要
 
@@ -93,10 +93,10 @@ LLMの関係性理解、構成的汎化、人間とAIの読みの多様性、関
 
 ## 現在地
 
-二つの対訳を見たAIが、関係の一部を読み取り、自分のKOTOで返答した例がある。未使用の記号がどこまで推測できるか、解釈の幅を意図した通りに調整できるかは未検証。実験的なPythonツールで構造の確認・用例の照合ができるが、公式の意味翻訳器はない。[ツールと検証](tools/README.md)を参照。再現のため、仕様の版とともに、使用した[リリース](https://github.com/Y-Kato/KWorld_KOTO/releases)タグまたはコミットを記録する。
+二つの対訳を見たAIが、関係の一部を読み取り、自分のKOTOで返答した例がある。未使用の記号がどこまで推測できるか、解釈の幅を意図した通りに調整できるかは未検証。実験的なPythonツールで構造の確認・用例の照合ができるが、公式の意味翻訳器はない。[ツールと検証](tools/README.md)を参照。再現のため、仕様の版とともに、使用した[リリース](https://github.com/Y-Kato/KOTO/releases)タグまたはコミットを記録する。
 
 KOTOは人間とChatGPTの対話から生まれた。異なる読みを寄せる際には、読んだ版と原文、どの記号から何を読み、何を自分で補ったかを添えてほしい。とりわけ、同じ関係を残したまま、私たちが思いつかなかった物語に出会いたい。
 
-[別の読みを寄せる](https://github.com/Y-Kato/KWorld_KOTO/discussions)　·　[投稿の手引き](CONTRIBUTING.md)
+[別の読みを寄せる](https://github.com/Y-Kato/KOTO/discussions)　·　[投稿の手引き](CONTRIBUTING.md)
 
 仕様・解説・作例・探究の手引きと雛形は [CC BY 4.0](LICENSE)。J0000の物語と探究録の各作品は、作者が個別に利用条件を決めます。 `tools/` のプログラムは[MITライセンス](tools/LICENSE)です。

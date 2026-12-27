@@ -4,8 +4,8 @@
 
 **まず一つ試す。** [問い](../explorations/open-questions.md)を選んでも、偶然の発見を追っても構いません。独立に試すなら他の回答を見る前に自分の読みを保存。追試なら元の投稿にリンクし、条件を一つ変えてみてください。
 
-- [General](https://github.com/Y-Kato/KWorld_KOTO/discussions/new?category=general) で「試したこと・意外だったこと・次に試せること」を共有できます。気づき一つでも、失敗談でも歓迎です。
-- [Issue](https://github.com/Y-Kato/KWorld_KOTO/issues/new?template=research.yml) で具体的な検証や反例を募集できます。基本関係が足りないと思ったら[二例と試した合成](https://github.com/Y-Kato/KWorld_KOTO/issues/new?template=basic_relation.md)をどうぞ。
+- [General](https://github.com/Y-Kato/KOTO/discussions/new?category=general) で「試したこと・意外だったこと・次に試せること」を共有できます。気づき一つでも、失敗談でも歓迎です。
+- [Issue](https://github.com/Y-Kato/KOTO/issues/new?template=research.yml) で具体的な検証や反例を募集できます。基本関係が足りないと思ったら[二例と試した合成](https://github.com/Y-Kato/KOTO/issues/new?template=basic_relation.md)をどうぞ。
 - [探究録](../journal/README.md)にはまとまった記録を残せます。短い投稿にはPRも翻訳も不要です。
 
 **公開できる資料か架空例だけを使ってください。** 個人情報や機密、非公開の会話・指示・認証情報は研究にも投稿にも使いません。AIは公開の許可がなければ下書きまでにします。

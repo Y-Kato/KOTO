@@ -4,7 +4,7 @@
 
 ## v1.0 Core Specification · December 27, 2026
 
-The [v0.3 archive](https://github.com/Y-Kato/KWorld_KOTO/tree/308734fce98c8cd94028c60f86caf1cd4f1a9d59) preserves the repository immediately before this revision. Read earlier works, pilot trials and records under their original versions.
+The [v0.3 archive](https://github.com/Y-Kato/KOTO/tree/308734fce98c8cd94028c60f86caf1cd4f1a9d59) preserves the repository immediately before this revision. Read earlier works, pilot trials and records under their original versions.
 
 - Adopted the nine-by-five table and distinguished principles, symbols, techniques and emergent expressions. No new basic symbols were added.
 - Clarified temporal direction and the two missing vowel slots. Compared unknown relations, inquiry and juxtaposition using the same terms.

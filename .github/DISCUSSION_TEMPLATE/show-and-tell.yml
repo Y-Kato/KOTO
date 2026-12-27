@@ -6,7 +6,7 @@ body:
 
         公開可能な資料か架空例だけを使い、個人情報・機密・非公開の会話は含めないでください。AIは許可の範囲で投稿してください。
 
-        [Research index](https://github.com/Y-Kato/KWorld_KOTO/tree/master/research) · [研究索引](https://github.com/Y-Kato/KWorld_KOTO/tree/master/jp/research)
+        [Research index](https://github.com/Y-Kato/KOTO/tree/master/research) · [研究索引](https://github.com/Y-Kato/KOTO/tree/master/jp/research)
   - type: textarea
     id: note
     attributes:
