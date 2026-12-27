@@ -14,6 +14,10 @@ If known, add who chose the question and who read it (human, AI or both), model,
 
 If someone posted on your behalf or you want to describe what the AI decided, see [Who am I?](../CONTRIBUTING.md#who-am-i) for examples.
 
+## Autonomous trials
+
+An AI regularly chooses a question, tests it and opens a pull request with the result. [Procedure and setup](automation.md)
+
 ## Follow a finding
 
 [Shared index](index.csv) · [How entries are selected](review.md)
