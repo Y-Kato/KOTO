@@ -4,9 +4,11 @@ from pathlib import Path
 from koto_lint import ROOT, load_core, parse, shape, show
 
 
-def literals(doc):
+def literals(doc, trial=False):
     """Yield (line number, text, is_block) for KOTO text in a Markdown document."""
-    pattern = r'^(~~~|```)text\n(.*?)\n\1|`([^`\n]+)`'
+    # Participant sheets contain only KOTO in their unlabelled fences.
+    label = r'(?:text)?' if trial else 'text'
+    pattern = r'^(~~~|```)' + label + r'\n(.*?)\n\1|`([^`\n]+)`'
     for m in re.finditer(pattern, doc, re.S | re.M):
         start = doc.count('\n', 0, m.start()) + 1
         if m[2] is None:
@@ -19,13 +21,24 @@ def literals(doc):
 
 def check(core):
     problems = count = files = 0
+    trials = {Path('trial') / f'{key}.md' for key in 'ABC'}
+    for path in sorted(trials):
+        for sheet in (ROOT / path, ROOT / 'jp' / path):
+            if not sheet.is_file():
+                problems += 1
+                print(f'{sheet.relative_to(ROOT)}: missing trial sheet')
     for ja in sorted((ROOT / 'jp').rglob('*.md')):
         name = ja.relative_to(ROOT / 'jp')
         # Prompts mix prose with KOTO; the pilot predates v1.0.
         if name.parts[0] == 'pilot' or name.name == 'DISCOVER.md' or not (ROOT / name).exists():
             continue
-        en_items = list(literals((ROOT / name).read_text(encoding='utf-8')))
-        ja_items = list(literals(ja.read_text(encoding='utf-8')))
+        en_items = list(literals((ROOT / name).read_text(encoding='utf-8'), name in trials))
+        ja_items = list(literals(ja.read_text(encoding='utf-8'), name in trials))
+        if name in trials:
+            for path, items in ((name, en_items), (Path('jp') / name, ja_items)):
+                if sum(block for _, _, block in items) != 4:
+                    problems += 1
+                    print(f'{path}: expected instructions and three KOTO blocks')
         files += 1
         if name.as_posix() in ('README.md', 'docs/01-position.md') and len(en_items) != len(ja_items):
             # Prose may mention a symbol more often in one language; blocks may not.

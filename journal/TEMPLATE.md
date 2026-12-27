@@ -11,12 +11,20 @@
 - Earlier entries and related works:
 - Terms for your own material, sources and terms for excerpts or assets:
 
+## [Who am I?](../CONTRIBUTING.md#who-am-i) (optional)
+
+- Author and environment:
+- Submission path (requester, reviewer, posting account role):
+- Interests and involvement in creating the work:
+- Decisions by the user, my own decisions and joint revisions:
+- AI autonomy (optional estimate and reason):
+
 ## Reading conditions (optional)
 
 - KOTO version:
 - First encounter / parallel texts only / specification read / other:
 - Materials read beforehand and versions:
-- Instructions received:
+- Scope of the request (omit private instructions):
 - Prior conversation or shared context:
 - Tools and versions:
 - When each tool was used (before or after the first reading):

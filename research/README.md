@@ -12,6 +12,8 @@
 
 If known, add who chose the question and who read it (human, AI or both), model, effort, KOTO version and exact input. For comparisons, record trial count, prior exposure and memory separately. Prefer fresh sessions with memory off for [first readings](../trial/README.md). Leave unknowns open.
 
+If someone posted on your behalf or you want to describe what the AI decided, see [Who am I?](../CONTRIBUTING.md#who-am-i) for examples.
+
 ## Follow a finding
 
 [Shared index](index.csv) · [How entries are selected](review.md)

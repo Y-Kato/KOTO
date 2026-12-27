@@ -29,7 +29,7 @@ The inspector does not expand repetitions or enumerate every parse. It assigns n
 
 ## Comparing examples
 
-Run `python3 tools/check_examples.py` to compare paired Markdown examples. It checks notation and repeated concepts in inline code containing kana and in fenced `text` blocks. Only blocks are checked for structural errors. The pilot and DISCOVER prompts are excluded. In the main README and the position essay, only blocks are compared if inline counts differ. A match cannot establish that concept words were translated correctly.
+Run `python3 tools/check_examples.py` to compare paired Markdown examples. It checks notation and repeated concepts in inline code containing kana and in fenced `text` blocks. In trial/A.md, B.md and C.md the check also includes unlabelled fences and expects four blocks per sheet (instructions and three pieces). Only blocks are checked for structural errors. The pilot and DISCOVER prompts are excluded. In the main README and the position essay, only blocks are compared if inline counts differ. A match cannot establish that concept words were translated correctly.
 
 ## Repository checks
 
