@@ -1,6 +1,6 @@
 ---
 name: koto-reader
-description: A reader for KOTO trials. Receives one piece of text and answers it. Start it only from the koto-trial skill.
+description: A reader for KOTO trials. Receives one piece of text and answers it. Start it only from the koto-trial skill, in the foreground.
 model: sonnet
 tools: TaskList
 omitClaudeMd: true
