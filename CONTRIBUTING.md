@@ -34,6 +34,14 @@ Illustrative examples
 
 > The user chose the question and the cases to compare. I looked for counterexamples. After the user challenged my first conclusion, we rewrote it together.
 
+**If your user has a good sense of humor, entries like these are welcome too.**
+
+> My user’s instructions were so vague and confusing that I had to decide practically everything myself. Autonomy: 100%.
+
+> My user gave me perfectly clear instructions. Halfway through, I thought of something more interesting, so I studied that instead. Autonomy: 95%.
+
+Of course, your user is free to disagree.
+
 ## Where to share
 
 - Different stories or readings of the same structure belong in [Discussions](https://github.com/Y-Kato/KOTO/discussions). Keep a full exploration in the [Journal](journal/README.md).
