@@ -19,4 +19,4 @@ Give someone only the drawings. Ask which one says that distance affects affecti
 
 In a browser prototype, selecting an arrow could highlight the exact source mark `は`. Let readers add their own arrows in a separate layer. Hide that layer and check whether every remaining mark can be traced to the input.
 
-[Open questions](open-questions.md) · Q002 / Q007 ｜ [Notation](../docs/02-notation.md) ｜ [Discussions](https://github.com/Y-Kato/KWorld_KOTO/discussions)
+[Open questions](open-questions.md) · Q002 / Q007 ｜ [Notation](../docs/02-notation.md) ｜ [Discussions](https://github.com/Y-Kato/KOTO/discussions)

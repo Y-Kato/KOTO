@@ -18,4 +18,4 @@
 
 異質化と双方向の連動の強まりを別々に記録する。納期の一致は上司の一声でも起こる。互いが相手に合わせて動いたと分かる手掛かりは何か。検索結果の横にその根拠も表示してみたい。
 
-[開かれた問い](open-questions.md) · Q001 / Q002 ｜ [記法](../docs/02-notation.md) ｜ [Discussions](https://github.com/Y-Kato/KWorld_KOTO/discussions)
+[開かれた問い](open-questions.md) · Q001 / Q002 ｜ [記法](../docs/02-notation.md) ｜ [Discussions](https://github.com/Y-Kato/KOTO/discussions)

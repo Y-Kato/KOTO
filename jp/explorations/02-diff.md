@@ -19,4 +19,4 @@
 
 作用について「述べた」「否定した」「触れていない」の三つを区別する。沈黙を反対意見と表示したら、道具の側が対立を作ってしまう。次は、同じ計画が失敗した理由を語る二人の証言で試せる。
 
-[開かれた問い](open-questions.md) · Q002 / Q006 ｜ [記法](../docs/02-notation.md) ｜ [Discussions](https://github.com/Y-Kato/KWorld_KOTO/discussions)
+[開かれた問い](open-questions.md) · Q002 / Q006 ｜ [記法](../docs/02-notation.md) ｜ [Discussions](https://github.com/Y-Kato/KOTO/discussions)

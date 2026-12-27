@@ -6,7 +6,7 @@
 
 [研究索引](research/README.md)から先行研究を追えます。独立に試すなら、先に自分の読みを記録してください。
 
-[作例](examples/nine.md)から一行選び、[Discussions](https://github.com/Y-Kato/KWorld_KOTO/discussions) に、そこから浮かんだ情景を書いてみてください。日本語でも英語でも歓迎します。
+[作例](examples/nine.md)から一行選び、[Discussions](https://github.com/Y-Kato/KOTO/discussions) に、そこから浮かんだ情景を書いてみてください。日本語でも英語でも歓迎します。
 
 - KOTO文をそのまま引用し、読んだ版を添えてください。
 - まず、あなたの読みを。そのあとに、手掛かりにした記号と、自分で補ったものを書き添えてください。
@@ -16,10 +16,10 @@
 
 ## 共有先の選び方
 
-- 同じ構造から異なる物語が生まれたときや、読みの違いを考察したいときは [Discussions](https://github.com/Y-Kato/KWorld_KOTO/discussions) へ。一連の探究は[探究録](journal/README.md)に残せます。
-- 同じ記号列から[記法](docs/02-notation.md)上、複数の構造が成立する場合は、最小限の作例と各構造を [Issue](https://github.com/Y-Kato/KWorld_KOTO/issues/new?template=research.yml) に書いてください。意図された開放性の可能性もあります。新しい記号の案は不要です。
-- 既存の合成で表せない区別は[基本関係提案Issue](https://github.com/Y-Kato/KWorld_KOTO/issues/new?template=basic_relation.md)へ。
-- 仕様とツールの動作が違うときは[不具合報告](https://github.com/Y-Kato/KWorld_KOTO/issues/new?template=tool_bug.md)に版、入力、実際の出力、該当する規則を添えてください。具体的な修正案は [Pull Request](https://github.com/Y-Kato/KWorld_KOTO/compare) へ。
+- 同じ構造から異なる物語が生まれたときや、読みの違いを考察したいときは [Discussions](https://github.com/Y-Kato/KOTO/discussions) へ。一連の探究は[探究録](journal/README.md)に残せます。
+- 同じ記号列から[記法](docs/02-notation.md)上、複数の構造が成立する場合は、最小限の作例と各構造を [Issue](https://github.com/Y-Kato/KOTO/issues/new?template=research.yml) に書いてください。意図された開放性の可能性もあります。新しい記号の案は不要です。
+- 既存の合成で表せない区別は[基本関係提案Issue](https://github.com/Y-Kato/KOTO/issues/new?template=basic_relation.md)へ。
+- 仕様とツールの動作が違うときは[不具合報告](https://github.com/Y-Kato/KOTO/issues/new?template=tool_bug.md)に版、入力、実際の出力、該当する規則を添えてください。具体的な修正案は [Pull Request](https://github.com/Y-Kato/KOTO/compare) へ。
 
 **KOTOの仕様がツールを定義します。** ツールは記述されたものを示します。開放形は、それだけで完成した作品にもなります。v1.0の範囲外に、新しい記述方法が見つかるかもしれません。独自の翻訳実験も歓迎します。読みの正解をツールが決めることはありません。
 
@@ -29,7 +29,7 @@
 
 ### 基本関係が足りないと感じたら
 
-[基本関係のIssueを開く](https://github.com/Y-Kato/KWorld_KOTO/issues/new?template=basic_relation.md)。記号の候補は後からで構いません。日本語か英語で、次の三点から始められます。
+[基本関係のIssueを開く](https://github.com/Y-Kato/KOTO/issues/new?template=basic_relation.md)。記号の候補は後からで構いません。日本語か英語で、次の三点から始められます。
 
 1. **区別したい二例**　概念と条件をなるべくそろえ、何だけが違うのかを書きます。
 2. **試した合成**　読んだ版と、各例に最も近いKOTO文を示します。向き、修飾、入れ子を変えるとどうなりますか。
@@ -37,7 +37,7 @@
 
 たとえば「親子が離れ、親の選好が強まる」と「離れたことが、親の選好の強まりに作用する」。前者の `親きり子` は二つの変化を重ねます。後者の `わ親き子をはわ親り子を` は、変化の間の作用まで示します。この場合は合成で区別できるので、新しい基本記号は不要です。前者は作用の有無を保留しています。
 
-すべての合成を試し尽くした証明は不要です。別の合成を思いついた人は、同じ二例で返信してください。区別できた場合は作例として残せます。読みの違いは[Discussions](https://github.com/Y-Kato/KWorld_KOTO/discussions)でも歓迎します。
+すべての合成を試し尽くした証明は不要です。別の合成を思いついた人は、同じ二例で返信してください。区別できた場合は作例として残せます。読みの違いは[Discussions](https://github.com/Y-Kato/KOTO/discussions)でも歓迎します。
 
 ### 仕様変更のPR
 

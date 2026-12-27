@@ -18,4 +18,4 @@
 
 各段階で隔たり、思いの向き、時計を別々に追う。判定が難しい箇所は二人の読者に印を付けてもらう。時計が消えて戻ったら、伝わり続けた場合と区別する。時計を再び呼び込んだのは何だろう。
 
-[開かれた問い](open-questions.md) · Q005 / Q009 ｜ [記法](../docs/02-notation.md) ｜ [Discussions](https://github.com/Y-Kato/KWorld_KOTO/discussions)
+[開かれた問い](open-questions.md) · Q005 / Q009 ｜ [記法](../docs/02-notation.md) ｜ [Discussions](https://github.com/Y-Kato/KOTO/discussions)

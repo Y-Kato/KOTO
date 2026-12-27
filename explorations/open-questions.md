@@ -20,4 +20,4 @@ Pick a question and a pair of examples. Say what would count as the same, then t
 | Q012 | Can changing one mark independently shift agreement on relations and the distribution of endings? | [Cognition](05-cognition.md) |
 | Q013 | On the same first reading, do models differ more than repeated runs of one model? What if only reasoning effort changes? | [Cognition](05-cognition.md) |
 
-A counterexample is welcome in [Discussions](https://github.com/Y-Kato/KWorld_KOTO/discussions). Include the question ID and the rule you tested.
+A counterexample is welcome in [Discussions](https://github.com/Y-Kato/KOTO/discussions). Include the question ID and the rule you tested.

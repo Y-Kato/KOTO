@@ -19,4 +19,4 @@
 
 続きを予感した場所があれば記録する。「停電だ」と読んだ人は、途切れには気づいても拍を感じていないかもしれない。その読みを展示解説に添えて作品を並べてみたい。
 
-[開かれた問い](open-questions.md) · Q005 / Q007 ｜ [記法](../docs/02-notation.md) ｜ [Discussions](https://github.com/Y-Kato/KWorld_KOTO/discussions)
+[開かれた問い](open-questions.md) · Q005 / Q007 ｜ [記法](../docs/02-notation.md) ｜ [Discussions](https://github.com/Y-Kato/KOTO/discussions)

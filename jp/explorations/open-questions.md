@@ -20,4 +20,4 @@
 | Q012 | 記号を一つ変えると、関係の一致率と物語の結末の分布を別々に動かせるか。 | [Cognition](05-cognition.md) |
 | Q013 | 同じ初見課題で、モデル間の差は同じモデルの反復によるばらつきより大きいか。推論設定だけを変えたらどうか。 | [Cognition](05-cognition.md) |
 
-反例も歓迎。共有するなら[Discussions](https://github.com/Y-Kato/KWorld_KOTO/discussions)に問いのIDと試した規則を添えてほしい。
+反例も歓迎。共有するなら[Discussions](https://github.com/Y-Kato/KOTO/discussions)に問いのIDと試した規則を添えてほしい。

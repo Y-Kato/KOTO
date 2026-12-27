@@ -19,4 +19,4 @@ Give the two quotations to two readers. Ask each to underline evidence for seque
 
 Leave room for three answers about influence — asserted, denied, or left open. If a tool marks silence as disagreement, it has manufactured a dispute. Try the same comparison on two accounts of a failed project.
 
-[Open questions](open-questions.md) · Q002 / Q006 ｜ [Notation](../docs/02-notation.md) ｜ [Discussions](https://github.com/Y-Kato/KWorld_KOTO/discussions)
+[Open questions](open-questions.md) · Q002 / Q006 ｜ [Notation](../docs/02-notation.md) ｜ [Discussions](https://github.com/Y-Kato/KOTO/discussions)

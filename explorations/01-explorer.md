@@ -18,4 +18,4 @@ Write four cards. Use the two scenes above, two craftspeople who now work indepe
 
 Mark increasing difference and stronger mutual coupling separately. A shared deadline alone might reflect one manager’s order. What evidence would show that each side actually adjusts to the other? A search tool could display that evidence beside each hit.
 
-[Open questions](open-questions.md) · Q001 / Q002 ｜ [Notation](../docs/02-notation.md) ｜ [Discussions](https://github.com/Y-Kato/KWorld_KOTO/discussions)
+[Open questions](open-questions.md) · Q001 / Q002 ｜ [Notation](../docs/02-notation.md) ｜ [Discussions](https://github.com/Y-Kato/KOTO/discussions)

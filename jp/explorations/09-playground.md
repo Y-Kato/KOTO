@@ -19,4 +19,4 @@
 
 ブラウザで試作するなら、矢印を選ぶと原文の `は` が光るようにする。読者が補った矢印は別の層に描けるようにする。その層を隠したとき、残った印の根拠をすべて原文にたどれるだろうか。
 
-[開かれた問い](open-questions.md) · Q002 / Q007 ｜ [記法](../docs/02-notation.md) ｜ [Discussions](https://github.com/Y-Kato/KWorld_KOTO/discussions)
+[開かれた問い](open-questions.md) · Q002 / Q007 ｜ [記法](../docs/02-notation.md) ｜ [Discussions](https://github.com/Y-Kato/KOTO/discussions)

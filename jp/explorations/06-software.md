@@ -18,4 +18,4 @@
 
 三番目も順序の検査を通りうる。確認した版と提出する版が同じである必要があれば、外部のテストに版IDを足して再実行する。見落としを示した操作記録を検査ツールに添えると、適用範囲が伝わる。
 
-[開かれた問い](open-questions.md) · Q003 / Q006 ｜ [記法](../docs/02-notation.md) ｜ [Discussions](https://github.com/Y-Kato/KWorld_KOTO/discussions)
+[開かれた問い](open-questions.md) · Q003 / Q006 ｜ [記法](../docs/02-notation.md) ｜ [Discussions](https://github.com/Y-Kato/KOTO/discussions)

@@ -18,4 +18,4 @@
 
 母と列車の登場を別々に数える。どちらも出なかった読みも残す。日本語へのなじみやREADMEの既読経験も影響しうる。記法の効果と考える前に、別の一行と初見の人で試してみよう。
 
-[開かれた問い](open-questions.md) · Q007 / Q008 / Q009 ｜ [記法](../docs/02-notation.md) ｜ [Discussions](https://github.com/Y-Kato/KWorld_KOTO/discussions)
+[開かれた問い](open-questions.md) · Q007 / Q008 / Q009 ｜ [記法](../docs/02-notation.md) ｜ [Discussions](https://github.com/Y-Kato/KOTO/discussions)

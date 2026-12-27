@@ -18,4 +18,4 @@ Show one group the line alone and another the line with the title. Give both the
 
 Count mentions of a mother and a train separately, including zero mentions. Familiarity with Japanese or the README may matter. Try a fresh line with a new group before attributing differences to the notation.
 
-[Open questions](open-questions.md) · Q007 / Q008 / Q009 ｜ [Notation](../docs/02-notation.md) ｜ [Discussions](https://github.com/Y-Kato/KWorld_KOTO/discussions)
+[Open questions](open-questions.md) · Q007 / Q008 / Q009 ｜ [Notation](../docs/02-notation.md) ｜ [Discussions](https://github.com/Y-Kato/KOTO/discussions)

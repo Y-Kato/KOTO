@@ -19,4 +19,4 @@ Start an entry with three fields — what changed, what lasted, and how the chan
 
 Keep borderline cases with the entry. If one editor tracks the festival and another tracks a family’s participation, both may have good reasons to file the same story differently. Let the atlas index both routes.
 
-[Open questions](open-questions.md) · Q001 / Q010 ｜ [Notation](../docs/02-notation.md) ｜ [Discussions](https://github.com/Y-Kato/KWorld_KOTO/discussions)
+[Open questions](open-questions.md) · Q001 / Q010 ｜ [Notation](../docs/02-notation.md) ｜ [Discussions](https://github.com/Y-Kato/KOTO/discussions)
