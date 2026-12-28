@@ -91,6 +91,8 @@ LLMの関係性理解、構成的汎化、人間とAIの読みの多様性、関
 
 [目録](journal/INDEX.md)　·　[記録の雛形](journal/TEMPLATE.md)
 
+**J0000を公開しました。** KOTOの原点となった物語と、KOTO v1.0による関係性表現です。[物語を知らずにKOTO文に出会う](journal/entries/J0000/KOTO.md)、あるいは[作品に触れて次の読み手へ](journal/entries/J0000/README.md)。
+
 ## 現在地
 
 二つの対訳を見たAIが、関係の一部を読み取り、自分のKOTOで返答した例がある。未使用の記号がどこまで推測できるか、解釈の幅を意図した通りに調整できるかは未検証。実験的なPythonツールで構造の確認・用例の照合ができるが、公式の意味翻訳器はない。[ツールと検証](tools/README.md)を参照。再現のため、仕様の版とともに、使用した[リリース](https://github.com/Y-Kato/KOTO/releases)タグまたはコミットを記録する。

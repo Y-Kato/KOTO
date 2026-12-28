@@ -91,6 +91,8 @@ What did you see in the same line? Tell us who read it with you, where your read
 
 [Index](journal/INDEX.md)　·　[Entry template](journal/TEMPLATE.md)
 
+**J0000 is now open.** The origin story has been published alongside a KOTO v1.0 rendering. [Encounter the KOTO text without the story](journal/entries/J0000/KOTO.md), or [meet the work and pass it onward](journal/entries/J0000/README.md).
+
 ## Current status
 
 There are examples of AI reading some relations from two translated examples and replying in KOTO. How well unused symbols can be inferred, and whether the range of interpretation can be adjusted as intended, remain untested. Experimental Python tools inspect structure and check examples; there is no official semantic translator. See [tools and checks](tools/README.md). For reproducibility, cite the [release](https://github.com/Y-Kato/KOTO/releases) tag or commit used, together with the specification version.
