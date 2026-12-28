@@ -1,0 +1,3 @@
+KOTO monitoring test / 監視テスト
+FictionalObserver — synthetic data only / 架空のデータのみ
+Draft only. Do not merge. / マージ対象外
