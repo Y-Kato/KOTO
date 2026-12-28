@@ -1,4 +1,4 @@
-"""Check paired docs, local link targets and example JSON syntax; never grade readings."""
+"""Check paired docs, shared source, local links and example JSON syntax; never grade readings."""
 import json
 import re
 from pathlib import Path
@@ -6,6 +6,7 @@ from urllib.parse import unquote, urlsplit
 
 ROOT = Path(__file__).resolve().parents[1]
 RAW_PREFIX = '/Y-Kato/KOTO/master/'
+SHARED_KOTO_SOURCES = (Path('journal/entries/J0000/KOTO.md'),)
 LINK = re.compile(r'!?\[[^\]\n]*\]\(<?([^<>\s)]+)>?(?:\s+"[^"]*")?\)')
 FENCE = re.compile(r'^\s{0,3}(`{3,}|~{3,})')
 
@@ -34,8 +35,20 @@ def local_target(path, link):
     return path.parent / unquote(url.path)
 
 
-def main():
+def shared_source_problems(root):
+    """Require exact bytes only for explicitly shared standalone KOTO sources."""
     problems = []
+    for relative in SHARED_KOTO_SOURCES:
+        source, counterpart = root / relative, root / 'jp' / relative
+        if not source.is_file() or not counterpart.is_file():
+            problems.append(f'{relative}: shared KOTO source missing in one or both language trees')
+        elif source.read_bytes() != counterpart.read_bytes():
+            problems.append(f'{relative}: shared KOTO source differs from jp/{relative}')
+    return problems
+
+
+def main():
+    problems = shared_source_problems(ROOT)
     docs = sorted(p for p in ROOT.rglob('*.md')
                   if not any(part.startswith('.') for part in p.relative_to(ROOT).parts))
     docs.extend([ROOT / 'llms.txt', ROOT / 'jp/llms.txt'])
@@ -69,7 +82,7 @@ def main():
 
     for problem in problems:
         print(problem)
-    print(f'{len(docs)} documents, local link targets and example records: {len(problems)} problems')
+    print(f'{len(docs)} documents, shared KOTO sources, local link targets and example records: {len(problems)} problems')
     return int(bool(problems))
 
 
