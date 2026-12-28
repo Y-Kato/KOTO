@@ -34,3 +34,5 @@ Run `python3 tools/check_examples.py` to compare paired Markdown examples. It ch
 ## Repository checks
 
 `python3 tools/check_repository.py` checks paired documentation, ordinary local Markdown link targets (not anchors or external availability), and basic syntax and required fields of the illustrative record. It does not fully validate the JSON Schema or judge meanings. GitHub Actions runs all four checks on pushes and pull requests.
+
+The standalone J0000 KOTO text is intentionally identical in both language trees. The repository check requires both copies to exist and match byte for byte, including concept words and whitespace. This is a source-preservation check, not a restriction on independent interpretations or translations of other works.
