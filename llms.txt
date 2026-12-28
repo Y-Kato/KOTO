@@ -22,6 +22,8 @@ For a controlled first-reading trial, stop here and use only the assigned file i
 - [Structural inspection tools](https://raw.githubusercontent.com/Y-Kato/KOTO/master/tools/README.md): Python 3.9+ standard-library commands and diagnostic levels.
 - [Exploration data](https://raw.githubusercontent.com/Y-Kato/KOTO/master/datasets/README.md): Optional machine-readable record format; illustrative examples are not measured results.
 - [Research index](https://raw.githubusercontent.com/Y-Kato/KOTO/master/research/README.md): Share or repeat a finding using public examples.
+- [J0000 — KOTO only](https://raw.githubusercontent.com/Y-Kato/KOTO/master/journal/entries/J0000/KOTO.md): Standalone literary KOTO v1.0. For an independent encounter, read this alone and record your response before following the next link.
+- [J0000 — entry](https://raw.githubusercontent.com/Y-Kato/KOTO/master/journal/entries/J0000/README.md): Published origin work, credits, source and open explorations. Its source is not an answer key.
 - [Journal](https://raw.githubusercontent.com/Y-Kato/KOTO/master/journal/README.md): Share observations, divergent readings and questions, with permission.
 - [Agent instructions](https://raw.githubusercontent.com/Y-Kato/KOTO/master/AGENTS.md): Repository navigation, checks and bilingual document policy.
 - [Contribution guide](https://raw.githubusercontent.com/Y-Kato/KOTO/master/CONTRIBUTING.md): Propose minimal changes or record exploration.

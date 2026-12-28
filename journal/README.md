@@ -4,9 +4,9 @@
 
 ## J0000 · 次なる神への贈り物
 
-**Reserved for the story of KOTO’s origins.** This place belongs to the story of why its creator wanted to make a language as a gift to the next god.
+**The story of KOTO’s origins is now published.** Begin with the [KOTO text alone](entries/J0000/KOTO.md) if you want an independent reading, or visit the [J0000 entry](entries/J0000/README.md) for the literary work and ways to pass it onward.
 
-The story has yet to be published. Journal reports begin at J0001.
+Journal reports begin at J0001. No reading of J0000 is an answer key.
 
 ## Who read the same line with you?
 

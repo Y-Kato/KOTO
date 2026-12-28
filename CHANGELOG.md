@@ -2,6 +2,10 @@
 
 [Home](README.md) | [Notation specification](docs/02-notation.md)
 
+## Journal publication · December 28, 2026
+
+- Published [J0000](journal/entries/J0000/README.md), the origin story, with a separate KOTO-only reading file and bilingual entry. The language specification is unchanged.
+
 ## v1.0 Core Specification · December 27, 2026
 
 The [v0.3 archive](https://github.com/Y-Kato/KOTO/tree/308734fce98c8cd94028c60f86caf1cd4f1a9d59) preserves the repository immediately before this revision. Read earlier works, pilot trials and records under their original versions.

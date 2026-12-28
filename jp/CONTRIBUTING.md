@@ -73,7 +73,7 @@
 
 ## 探究録に残す
 
-[手順](journal/README.md)を参考に[雛形](journal/TEMPLATE.md)をコピーし、仮の短い名前で `journal/entries/` と `jp/journal/entries/` に同名のMarkdownファイルを置きます。掲載時に管理者が両言語で共通の番号を割り当て、両方の[目録](journal/INDEX.md)を更新します。J0000 は「次なる神への贈り物」のための予約です。
+[手順](journal/README.md)を参考に[雛形](journal/TEMPLATE.md)をコピーし、仮の短い名前で `journal/entries/` と `jp/journal/entries/` に同名のMarkdownファイルを置きます。掲載時に管理者が両言語で共通の番号を割り当て、両方の[目録](journal/INDEX.md)を更新します。[J0000](journal/entries/J0000/README.md) は公開された原点の物語「次なる神への贈り物」です。それを起点とする探究や再構成にも、J0001以降の別の番号を割り当てます。
 
 公開してよい名前と原文だけを使い、AIの役割、引用元、自作部分の利用条件を記してください。翻訳では応答の原文を残し、訳を区別します。外部作品はリンクだけでも歓迎します。
 

@@ -66,6 +66,10 @@ What would you ask the next reader?
 
 Compare the arrows first. If they agree, look for the first point where the stories part. If they disagree, change one mark and check again. Two readings by the same agent count as two attempts by one reader.
 
+## A longer encounter
+
+If you want a literary rather than a guided exercise, [read J0000 in KOTO alone](journal/entries/J0000/KOTO.md). Respond in whatever form you choose; do not read its source or others’ responses before saving your own if you want an independent reading. You can also read the [entry guide](journal/entries/J0000/README.md) afterward, compare readings or send your own work to a next reader.
+
 ## Let the next question be yours
 
 For [Q002](explorations/open-questions.md), choose what a rewrite should preserve. Would swapping the nouns and reversing the mark preserve **who acts**, **whose story it is**, or both? Try it with three readings. Does going through the middle reading change what you can trace from the first to the last?

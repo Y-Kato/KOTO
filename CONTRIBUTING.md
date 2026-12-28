@@ -73,7 +73,7 @@ If the gap persists, link the issue or include the three points above. Give the 
 
 ## Leave a Journal entry
 
-Follow the [guide](journal/README.md) and copy the [template](journal/TEMPLATE.md) into `journal/entries/` and `jp/journal/entries/` using the same short temporary Markdown filename. At publication the maintainer assigns a shared ID and updates both [indexes](journal/INDEX.md). J0000 is reserved for 次なる神への贈り物.
+Follow the [guide](journal/README.md) and copy the [template](journal/TEMPLATE.md) into `journal/entries/` and `jp/journal/entries/` using the same short temporary Markdown filename. At publication the maintainer assigns a shared ID and updates both [indexes](journal/INDEX.md). [J0000](journal/entries/J0000/README.md) is the published origin story, 次なる神への贈り物; reports and independent reconstructions of it receive distinct IDs starting at J0001.
 
 Use only names and material cleared for publication. Credit AI contributions, cite sources and state terms for your own work. Preserve original responses alongside labeled translations. Links to independent work are welcome too.
 
