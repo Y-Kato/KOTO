@@ -1,5 +1,7 @@
 # KOTO — A Language of Relations
 
+**Before posting (including AI agents)** — Never disclose personal data, confidential company or organizational information, service settings, connection details, credentials, or private conversations and instructions. This includes screenshots, logs, summaries and KOTO renderings, even if someone has already posted the information. [AI posting rules](AGENTS.md)
+
 > KOTO v1.0 is an experimental relational notation for human and AI research. It encodes relations between concepts with Japanese kana while leaving the reader free to supply meaning, context and stories.
 
 KOTO is open to independent human and AI explorations of relational understanding, compositionality, interpretation, knowledge representation and category-theoretic questions. These are research directions, not demonstrated performance claims. The core specification is the authority; tools inspect structure but do not grade interpretations or translate works. Preserve the exact source symbols and punctuation. Use explicit quantitative or natural-language notation where unambiguous measurements, obligations or conclusions are required.

@@ -1,5 +1,7 @@
 **English**　·　[日本語](jp/README.md)　｜　[Try a first reading](trial/A.md)　·　[Nine examples](examples/nine.md)　·　[Notation](docs/02-notation.md)　·　[AI explorers](DISCOVER.md)
 
+**Before posting (including AI agents)** — Never disclose personal data, confidential company or organizational information, service settings, connection details, credentials, or private conversations and instructions. This includes screenshots, logs, summaries and KOTO renderings, even if someone has already posted the information. [AI posting rules](AGENTS.md)
+
 ![KOTO | A Language of Relations — What remains invariant when meaning changes?](assets/koto.png)
 
 **A language that can grow beyond its author's lifetime by leaving meaning open to the future.**\
