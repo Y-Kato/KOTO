@@ -36,3 +36,5 @@ jobs:
         run: python3 tools/check_repository.py
       - name: Test trial bookkeeping
         run: python3 tools/trial_kit.py selftest
+      - name: Check Discussion reply drafts
+        run: python3 tools/publish_reply.py --check

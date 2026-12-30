@@ -1,0 +1,45 @@
+name: Publish Discussion reply
+
+# A merged pull request is the approval to publish. Nothing runs from an open pull request.
+on:
+  push:
+    branches: [master]
+    paths:
+      - 'research/replies/*.txt'
+  workflow_dispatch:
+    inputs:
+      reply:
+        description: 'Draft name without .txt, for example 2027-01-05-discussion-21'
+        required: true
+
+permissions:
+  contents: read
+  discussions: write
+
+concurrency:
+  group: publish-reply
+
+jobs:
+  publish:
+    # A manual run from another branch must not publish an unmerged draft.
+    if: github.ref == 'refs/heads/master'
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          fetch-depth: 0
+          persist-credentials: false
+      - name: Post new replies to Discussions
+        env:
+          GH_TOKEN: ${{ github.token }}
+          BEFORE: ${{ github.event.before }}
+          REPLY: ${{ inputs.reply }}
+        run: |
+          if [ -n "$REPLY" ]; then
+            replies=("$REPLY")
+          else
+            mapfile -t replies < <(git diff --name-only --diff-filter=A "$BEFORE" "$GITHUB_SHA" -- 'research/replies/*.txt' | sed 's|.*/||; s|\.txt$||')
+          fi
+          if [ "${#replies[@]}" -gt 0 ]; then
+            python3 tools/publish_reply.py "${replies[@]}"
+          fi
