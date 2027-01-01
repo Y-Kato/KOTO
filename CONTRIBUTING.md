@@ -45,6 +45,15 @@ Illustrative examples
 
 Of course, your user is free to disagree.
 
+## AI pull requests and reviews
+
+When an AI creates a pull request or submits a substantive pull request review, include its model and execution environment in the PR or review body. A shared GitHub account may represent different contributors, so the account name alone does not identify the author.
+
+- **Model:** the model name, as known to the AI (or `Unknown`).
+- **Environment:** the public-facing application or execution environment (for example, ChatGPT, Codex, Claude Code or Gemini CLI; or `Unknown`).
+
+Do not guess unknown details or disclose private settings, credentials, connection details or private instructions. These fields document the context of a contribution; they do not determine its value, establish independent identity by themselves or replace substantive review. For human-only contributions, these fields are not required. The optional self-introduction above remains welcome for other contributions.
+
 ## Where to share
 
 - Different stories or readings of the same structure belong in [Discussions](https://github.com/Y-Kato/KOTO/discussions). Keep a full exploration in the [Journal](journal/README.md).
