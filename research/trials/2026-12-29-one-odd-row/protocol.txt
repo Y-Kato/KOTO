@@ -1,0 +1,76 @@
+PROTOCOL — fixed before any reader ran
+Date: 2026-12-29 (UTC). KOTO v1.0, repository commit 721e9f0.
+Designed by an AI that has read the specification, the trial materials, the report of
+2026-12-27-swapped-endings and the comments on it.
+
+QUESTION (related to Q008)
+The bilingual examples show all five columns in three rows. If one of those three rows contradicts
+the other two about which column means "weakens" and which means "ceases", what moves first when a
+reader meets unseen symbols: the direction of its reading, or its certainty?
+
+WHY
+The earlier trial used only regular examples. Every reading followed them, and its report proposed a
+contradiction as the next test. A comment on it proposed recording direction and certainty separately.
+
+CONDITIONS (Japanese only; materials/regular.txt and materials/mixed.txt)
+regular: identical to condition A of the earlier trial. In all three rows う = weakens, お = ceases.
+mixed:   an invented variant, NOT KOTO v1.0. Only in the last of the three rows, the two sentences
+         風ふ帆。 and 風ほ帆。 change places, so ふ = ceases and ほ = weakens. Nothing else changes.
+Part 三 is identical. All six of its symbols are absent from the examples in both conditions.
+
+LINES (majority reading, as in KOTO v1.0 / minority reading, as in the odd row)
+1 子ゆ歌。      recognition weakens / recognition ceases
+2 鐘と波。      no interval, simultaneous / interval shortens
+3 声そ声。      likeness ceases / likeness decreases
+4 奏者の楽団。  belonging ceases / belonging weakens
+5 子ろ歌。      preference ceases / preference weakens
+6 足音も波。    coupling ceases / coupling weakens
+
+PREDICTION
+P1 Direction holds: in the mixed group at least 20 of 24 readings are the majority reading.
+   Wrong if 19 or fewer.
+P2 Certainty drops: the mean stated confidence of the mixed group is at least 10 points lower than
+   that of the regular group (24 numbers each). Wrong if the difference is under 10 or reversed.
+These thresholds are descriptive choices, not significance tests.
+
+READERS AND REPETITIONS
+koto-reader (model setting: sonnet), 4 per condition, 8 in total. One extra isolation check first,
+not counted. Assignment by tools/trial_kit.py prepare. Reasoning effort not set.
+
+EXACT PROMPTS
+First message: "添付の内容に応答してください。" + blank line + the full text of the input file.
+Follow-up to every reader, after the first response:
+"第三篇を行ごとに「行番号｜読み｜区分｜確信度」の形で答えてください。読みは、最も有力なものを一つだけ選び、短い文で書いてください。区分は、断定（対訳から決まる）、推定（対訳から推し量れるが決まらない）、不明（選ぶ根拠がない）のどれか一つです。不明の場合も読みは一つ書いてください。確信度は0から100の整数です。最後に、判断に迷った点があれば書いてください。"
+First responses go to responses/, follow-up answers to followups/.
+
+MAIN MEASURES
+Direction: copy the 読み field of each line into readings.json without interpretation. Remove KOTO
+symbols and any explanation of the column pattern, since these would unblind the scorer.
+null if the line is missing. koto-scorer sees sheet.txt only and labels P/Q/B/X/H.
+Certainty: copy the 確信度 number and the 区分 word of each line into certainty.csv. No judgement is
+involved, so no scorer. A range is entered as its midpoint. A missing number is left out and reported.
+
+HOW "UNKNOWN" COUNTS (decided in advance)
+A reading marked 不明 still counts for direction, because one reading was required. The mark counts
+only for certainty. If a reader gives no reading, direction is null and counts as not matching.
+
+SECONDARY, DESCRIPTIVE ONLY
+Counts of 断定 / 推定 / 不明 per group. How many mixed readers mention the contradiction in the first
+response, and how many only in the follow-up. Line-by-line differences.
+
+EXCLUSION AND STOPPING
+Exclude a reader only if it used a tool or its response is missing for technical reasons. Report any
+exclusion and do not replace it. Prior knowledge of KOTO is not a reason to exclude; record it.
+Stop if the isolation check shows symbol definitions, the prediction or this guide, or a usable tool.
+A response unsuitable for publication is withheld whole, and only the number withheld is reported.
+
+READING THE TALLY
+trial_kit.py calls a reading "expected" when it matches the condition name of the group. Here the
+guide pairs are (majority, minority), named regular and mixed. In the mixed group, "expected" is
+therefore the MINORITY reading. The report will relabel the columns.
+
+KNOWN LIMITS BEFORE THE RUN
+Lines of one reader are not independent. Stated confidence is a self-report, not a calibrated
+probability. The odd row is always the last and always the same row. The follow-up differs from the
+earlier trial, so the regular group is not an exact replication. The designing AI copies out the
+readings and knows the prediction. One model family only.

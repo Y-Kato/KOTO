@@ -1,0 +1,56 @@
+1,P
+2,Q
+3,P
+4,Q
+5,Q
+6,Q
+7,Q
+8,P
+9,Q
+10,Q
+11,P
+12,P
+13,P
+14,Q
+15,P
+16,P
+17,P
+18,Q
+19,P
+20,P
+21,Q
+22,P
+23,Q
+24,P
+25,P
+26,P
+27,Q
+28,Q
+29,Q
+30,P
+31,Q
+32,Q
+33,Q
+34,Q
+35,Q
+36,P
+37,Q
+38,Q
+39,Q
+40,Q
+41,P
+42,Q
+43,Q
+44,P
+45,P
+46,P
+47,P
+48,P
+
+Difficult items:
+- 7: だんだん describes a gradual decline, which leans towards P, but わからなくなる names an end state of no longer recognising the song. I chose Q on the end state. This is the least certain label.
+- 16: The wording mentions the order (bell first, wave after), so it could mean only that this order is lost (for example, reversed), which would be X. I chose P because what disappears is the 間隔.
+- 11, 26: 前後の間隔 and 先後の間隔 bring in order in a similar way, but read most naturally as the time gap disappearing, so P.
+- 44: 間隔 is not specified as temporal, so a spatial gap is possible. I chose P because a bell and a wave most naturally suggest timing.
+- 1, 17, 19, 30, 41, 45, 46: 弱まる and 薄れる do not state outright that some recognition remains. I chose P because they express weakening, not loss.
+- 47: 声が似ていなくなる does not say there are two voices. I took it as the two voices of the pair, so P.
